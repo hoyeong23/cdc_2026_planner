@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CDC 2026 하와이</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#ff5d8f">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CDC 하와이">
+<style>
+:root{--bg:#fff8f1;--card:#ffffff;--ink:#1f2a37;--sub:#5b6878;--line:#efe3d6;--sea:#0e8fa3;--sea2:#36c3c9;--sun:#ff8a4c;--sun2:#ffc15e;--pink:#ff5d8f;--leaf:#2f9e6e;--chip:#fff1e3;--shadow:0 6px 20px rgba(31,42,55,.08)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0f1720;--card:#17212c;--ink:#eef3f8;--sub:#a3b1c0;--line:#25313e;--chip:#1f2b38;--shadow:0 6px 20px rgba(0,0,0,.35)}}
+:root[data-theme="dark"]{--bg:#0f1720;--card:#17212c;--ink:#eef3f8;--sub:#a3b1c0;--line:#25313e;--chip:#1f2b38;--shadow:0 6px 20px rgba(0,0,0,.35)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+@keyframes wave{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-8px) rotate(4deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes sun{0%,100%{box-shadow:0 0 0 0 rgba(255,193,94,.55)}50%{box-shadow:0 0 0 18px rgba(255,193,94,0)}}
+</style>
+</head>
+<body>
+<header>
+<div style="position:relative;overflow:hidden;padding:28px 16px 70px;color:#fff;background:linear-gradient(160deg,#ff8a4c 0%,#ff5d8f 45%,#0e8fa3 100%)">
+  <div style="position:absolute;right:22px;top:22px;width:64px;height:64px;border-radius:50%;background:radial-gradient(circle,#fff3c4,#ffc15e);animation:sun 3s ease-in-out infinite"></div>
+  <div style="font-size:13px;letter-spacing:.08em;opacity:.9">IEEE CDC 2026 · HONOLULU</div>
+  <h1 style="margin:6px 0 4px;font-size:30px;line-height:1.2">🌺 하와이 학회<br>여행 일정표</h1>
+  <div style="opacity:.95">12/14 (월) 출국 → 12/21 (월) 집 도착</div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px">
+    <span style="background:rgba(255,255,255,.22);padding:6px 10px;border-radius:999px;font-size:13px">🎤 RI 발표 12/17 10:42</span>
+    <span style="background:rgba(255,255,255,.22);padding:6px 10px;border-radius:999px;font-size:13px">🏨 Hilton Hawaiian Village</span>
+    <span style="background:rgba(255,255,255,.22);padding:6px 10px;border-radius:999px;font-size:13px">⏰ 한국보다 19시간 늦음</span>
+  </div>
+  <div style="position:absolute;left:12%;bottom:44px;font-size:26px;animation:float 4s ease-in-out infinite">🌴</div>
+  <div style="position:absolute;right:16%;bottom:40px;font-size:22px;animation:float 5s ease-in-out infinite .6s">🐢</div>
+  <svg viewBox="0 0 1200 60" preserveAspectRatio="none" style="position:absolute;left:0;bottom:0;width:200%;height:46px;animation:wave 9s linear infinite"><path d="M0 30 Q75 5 150 30 T300 30 T450 30 T600 30 T750 30 T900 30 T1050 30 T1200 30 V60 H0Z" fill="var(--bg)" opacity=".55"/></svg>
+  <svg viewBox="0 0 1200 60" preserveAspectRatio="none" style="position:absolute;left:0;bottom:-2px;width:200%;height:36px;animation:wave 6s linear infinite reverse"><path d="M0 30 Q75 55 150 30 T300 30 T450 30 T600 30 T750 30 T900 30 T1050 30 T1200 30 V60 H0Z" fill="var(--bg)"/></svg>
+</div>
+</header>
+
+<style>
+.wrap{max-width:640px;margin:0 auto;padding:0 16px 80px}
+.nav{position:sticky;top:0;z-index:20;background:var(--bg);margin:0 -16px;padding:10px 16px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line)}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:none;text-decoration:none;color:var(--ink);background:var(--chip);border-radius:999px;padding:7px 12px;font-size:13px;font-weight:600;transition:transform .15s,background .2s}
+.nav a.on{background:var(--sea);color:#fff}
+.nav a:active{transform:scale(.94)}
+.card{background:var(--card);border-radius:20px;box-shadow:var(--shadow);padding:16px;margin:14px 0;animation:rise .5s ease both}
+.row{display:flex;gap:12px;align-items:center}
+.big{font-size:28px;font-weight:800;font-variant-numeric:tabular-nums}
+.muted{color:var(--sub);font-size:13px}
+</style>
+<main class="wrap">
+<nav class="nav" id="nav">
+  <a href="#today">⭐ 지금</a><a href="#tools">🧰 도구</a><a href="#before">✅ 출국 전</a><a href="#d14">14 월</a><a href="#d15">15 화</a><a href="#d16">16 수</a><a href="#d17">17 목 🎤</a><a href="#d18">18 금</a><a href="#d19">19 토</a><a href="#d20">20–21 도쿄</a><a href="#gift">🎁 기념품</a><a href="#esim">📶 eSIM</a><a href="#todo">❓ 확인</a>
+</nav>
+
+<section id="today" class="card" style="background:linear-gradient(135deg,var(--card),var(--chip))">
+  <div class="row" style="justify-content:space-between">
+    <div>
+      <div class="muted">내 플래시 토크까지</div>
+      <div class="big" id="cd">12/17 (목) 10:42</div>
+      <div class="muted" id="cdk">한국 시각 12/18 05:42 · South Pacific 1</div>
+    </div>
+    <svg width="86" height="86" viewBox="0 0 86 86" aria-label="체크리스트 진행률">
+      <circle cx="43" cy="43" r="36" fill="none" stroke="var(--line)" stroke-width="9"/>
+      <circle id="ring" cx="43" cy="43" r="36" fill="none" stroke="url(#g)" stroke-width="9" stroke-linecap="round" stroke-dasharray="226.2" stroke-dashoffset="226.2" transform="rotate(-90 43 43)" style="transition:stroke-dashoffset .6s cubic-bezier(.2,.8,.2,1)"/>
+      <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ff8a4c"/><stop offset="1" stop-color="#0e8fa3"/></linearGradient></defs>
+      <text x="43" y="48" text-anchor="middle" font-size="17" font-weight="800" fill="currentColor" id="pct">0%</text>
+    </svg>
+  </div>
+  <div id="nowbox" style="margin-top:12px;padding:12px;border-radius:14px;background:var(--bg)">
+    <div class="muted">하와이 지금</div>
+    <div style="font-weight:700" id="nowtxt">체크한 항목은 이 폰에 저장돼요. 날짜 칩을 눌러 그날로 이동하세요.</div>
+  </div>
+</section>
+
+<style>
+.tools{display:grid;grid-template-columns:1fr;gap:12px}
+.tbtn{border:0;border-radius:12px;padding:10px 14px;font:inherit;font-weight:700;cursor:pointer;transition:transform .12s}
+.tbtn:active{transform:scale(.95)}
+.conv input{width:100%;font:inherit;font-size:20px;padding:10px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+</style>
+<section id="tools" class="tools">
+  <div class="card conv">
+    <div style="font-weight:800;margin-bottom:8px">🕐 시차 변환기</div>
+    <label class="muted" for="hi">하와이 시각을 넣으면 한국 시각이 나와요</label>
+    <input id="hi" type="time" value="10:42">
+    <div style="margin-top:10px;font-size:18px">🇰🇷 <b id="ko">다음 날 05:42</b></div>
+    <div class="muted">한국 = 하와이 + 19시간 (도쿄는 한국과 같아요)</div>
+  </div>
+  <div class="card">
+    <div style="font-weight:800;margin-bottom:6px">🎤 플래시 토크 연습 타이머</div>
+    <div class="muted">목표 2:50 · 질문 없음 · 3분 엄수</div>
+    <div style="position:relative;height:14px;background:var(--line);border-radius:999px;margin:14px 0;overflow:hidden">
+      <div id="tbar" style="position:absolute;inset:0 auto 0 0;width:0;background:linear-gradient(90deg,#2f9e6e,#ffc15e 80%,#ff5d8f);border-radius:999px;transition:width .2s linear"></div>
+    </div>
+    <div class="row" style="justify-content:space-between">
+      <div class="big" id="tt">0:00</div>
+      <div class="row" style="gap:8px">
+        <button class="tbtn" id="tgo" style="background:var(--sea);color:#fff">시작</button>
+        <button class="tbtn" id="trs" style="background:var(--chip);color:var(--ink)">초기화</button>
+      </div>
+    </div>
+    <div id="tseg" class="muted" style="margin-top:8px">0:00–0:15 이름, 제목, 한 줄 훅</div>
+    <div class="muted" style="margin-top:6px">연습 횟수: <b id="tcount">0</b> / 3</div>
+  </div>
+</section>
+
+<style>
+.sec h2{font-size:21px;margin:30px 0 4px;display:flex;align-items:center;gap:8px}
+.daybadge{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:48px;height:48px;border-radius:14px;color:#fff;font-size:11px;line-height:1.1;font-weight:700;flex:none}
+.daybadge b{font-size:18px}
+.chk{list-style:none;margin:8px 0 0;padding:0}
+.chk li{margin:0}
+.chk label{display:flex;gap:10px;align-items:flex-start;padding:10px 4px;border-bottom:1px dashed var(--line);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.chk li:last-child label{border-bottom:0}
+.chk input{appearance:none;-webkit-appearance:none;flex:none;width:24px;height:24px;margin:0;border-radius:8px;border:2px solid var(--sea);display:grid;place-items:center;transition:all .2s;background:var(--card)}
+.chk input::after{content:"";width:6px;height:12px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg) scale(0);margin-top:-3px;transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
+.chk input:checked{background:var(--sea);border-color:var(--sea)}
+.chk input:checked::after{transform:rotate(45deg) scale(1)}
+.chk input:checked+span{color:var(--sub);text-decoration:line-through;text-decoration-color:var(--sea2)}
+.chk span{transition:color .2s}
+.t{display:inline-block;min-width:46px;font-weight:800;color:var(--sea);font-variant-numeric:tabular-nums}
+.tl{position:relative;margin:8px 0 0 8px;padding-left:18px;border-left:3px solid var(--line)}
+.tl div{position:relative;padding:6px 0}
+.tl div::before{content:"";position:absolute;left:-26px;top:12px;width:13px;height:13px;border-radius:50%;background:var(--sun);box-shadow:0 0 0 3px var(--card)}
+.note{border-radius:14px;padding:12px;margin:10px 0;font-size:14px}
+.n-sea{background:rgba(14,143,163,.12)}.n-sun{background:rgba(255,138,76,.14)}.n-pink{background:rgba(255,93,143,.12)}.n-leaf{background:rgba(47,158,110,.13)}
+.star{color:#f5a623;font-weight:800}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 7px;border-radius:999px;background:var(--chip);color:var(--sub);margin-right:4px}
+.sub{font-weight:800;margin:14px 0 2px;font-size:15px}
+.pick{display:grid;gap:8px;margin-top:8px}
+.pick label{display:flex;gap:10px;align-items:flex-start;padding:10px;border-radius:14px;border:2px solid var(--line);cursor:pointer;transition:border-color .2s,background .2s}
+.pick input{margin-top:4px;accent-color:var(--pink)}
+.pick label:has(input:checked){border-color:var(--pink);background:rgba(255,93,143,.08)}
+details{margin-top:8px}
+summary{cursor:pointer;font-weight:700;color:var(--sea);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"▸ ";display:inline-block;transition:transform .2s}
+details[open] summary::before{transform:rotate(90deg)}
+.filt{display:flex;gap:6px;margin:8px 0 0}
+.filt button{border:0;border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;font-weight:700;background:var(--chip);color:var(--ink);cursor:pointer}
+.filt button.on{background:var(--ink);color:var(--bg)}
+body.only2 .talk:not(.s2),body.only1 .talk:not(.s1):not(.s2){display:none}
+.prog{height:6px;border-radius:999px;background:var(--line);margin-top:8px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--sun),var(--pink));transition:width .5s}
+.pop{position:fixed;pointer-events:none;font-size:22px;z-index:99;animation:popf .9s ease-out forwards}
+@keyframes popf{from{opacity:1;transform:translate(0,0) scale(.6)}to{opacity:0;transform:translate(var(--dx),-80px) scale(1.3)}}
+</style>
+
+<section id="before" class="sec">
+<h2>✅ 출국 전 체크</h2>
+<div class="card" data-group>
+  <div class="sub">지금 바로 (12/11~12/12)</div>
+  <ul class="chk">
+    <li><label><input type="checkbox" data-k="b1" checked><span>ESTA 승인 (2028-11-07까지)</span></label></li>
+    <li><label><input type="checkbox" data-k="b2" checked><span>스터디카이 (12/15 15:00), 랩세미나 (12/18 15:00) 어떻게 할지 알리기</span></label></li>
+    <li><label><input type="checkbox" data-k="b3"><span>도쿄대 친구와 12/20 저녁 약속 (추천: 시나가와역 고난 출구, 21:00쯤)</span></label></li>
+  </ul>
+  <div class="sub">12/13 (일)까지</div>
+  <ul class="chk">
+    <li><label><input type="checkbox" data-k="b4"><span>플래시 토크 연습 2:50, 이름과 논문 제목으로 시작</span></label></li>
+    <li><label><input type="checkbox" data-k="b5"><span>인터랙티브용 상세 슬라이드 4~5장</span></label></li>
+    <li><label><input type="checkbox" data-k="b6"><span>슬라이드 PDF 백업 (USB, 클라우드)</span></label></li>
+    <li><label><input type="checkbox" data-k="b7" checked><span>ICM 리뷰 제출 (12/11 완료)</span></label></li>
+    <li><label><input type="checkbox" data-k="b8"><span>에어비앤비 앱에서 출입 방법과 주소 확인</span></label></li>
+  </ul>
+  <div class="sub">출국 전날~당일</div>
+  <ul class="chk">
+    <li><label><input type="checkbox" data-k="b9" checked><span>미국·일본 eSIM 집 Wi-Fi에서 설치, 두 회선 꺼 두기</span></label></li>
+    <li><label><input type="checkbox" data-k="b10"><span>YP151 온라인 체크인, 좌석 지정</span></label></li>
+    <li><label><input type="checkbox" data-k="b11" checked><span>렌터카 예약 바우처 폰에 저장</span></label></li>
+    <li><label><input type="checkbox" data-k="b12"><span>TA 복무일지 승인요청 (12/14)</span></label></li>
+  </ul>
+</div>
+
+<div class="card">
+  <div class="sub" style="margin-top:0">🧳 짐 싸기</div>
+  <div class="prog"><i id="packbar"></i></div>
+  <ul class="chk" id="pack">
+    <li><label><input type="checkbox" data-k="p1"><span>🛂 여권</span></label></li>
+    <li><label><input type="checkbox" data-k="p2"><span>🪪 한국 면허 원본 + 국제운전면허증</span></label></li>
+    <li><label><input type="checkbox" data-k="p3"><span>💳 주 운전자 명의 신용카드 (칩 카드, 유니온페이 안 됨)</span></label></li>
+    <li><label><input type="checkbox" data-k="p4"><span>💻 노트북과 충전기</span></label></li>
+    <li><label><input type="checkbox" data-k="p5"><span>🔌 HDMI 어댑터</span></label></li>
+    <li><label><input type="checkbox" data-k="p6"><span>🔌 미국형 플러그 어댑터 (120V)</span></label></li>
+    <li><label><input type="checkbox" data-k="p7"><span>🧳 위탁 1개 23kg (세 변 합 158cm)</span></label></li>
+    <li><label><input type="checkbox" data-k="p8"><span>🎒 기내 55x40x20 + 개인 물품, 합쳐 10kg</span></label></li>
+    <li><label><input type="checkbox" data-k="p9"><span>📏 귀국편 기내 가방은 55x35x22로 더 좁아요, 크기 확인</span></label></li>
+  </ul>
+</div>
+</section>
+
+<section id="d14" class="sec">
+<h2><span class="daybadge" style="background:linear-gradient(135deg,#7b61ff,#ff5d8f)">12월<b>14</b></span>월 · 출국 & 도착</h2>
+<div class="card">
+  <div class="note n-sea" style="margin-top:0">💕 <b>출발 전 여자친구와 점심</b><br>13:40 동대구역에서 만나 14:50까지 식사, 15:10까지 3층 2번 홈. 식당은 환승센터나 역 안이 버스 타는 곳과 가까워요.</div>
+  <div class="note n-pink">🚌 <b>동대구 15:20 → 인천공항 T1</b><br>환승센터 3층 2번 홈, 좌석 15번, 대성고속 우등. 승차권 QR은 예매 앱에. 에어프레미아는 <b>T1에서 꼭 내리기</b>.</div>
+  <ul class="chk">
+    <li><label><input type="checkbox" data-k="a1"><span><i class="t">12:20</i> 집에서 출발 (급행8 → 진천역 → 1호선 동대구역, 1시간 20분 안팎). 당일 카카오맵 다시 확인</span></label></li>
+    <li><label><input type="checkbox" data-k="a2"><span>짐이 무겁거나 빠듯하면 택시로 동대구역</span></label></li>
+    <li><label><input type="checkbox" data-k="a1b"><span><i class="t">13:40</i> 💕 동대구역에서 여자친구 만나기</span></label></li>
+    <li><label><input type="checkbox" data-k="a1c"><span><i class="t">13:45</i> 🍽️ 동대구역에서 여자친구와 점심 (~14:50). 캐리어 둘 자리 있는 곳으로</span></label></li>
+    <li><label><input type="checkbox" data-k="a1d"><span><i class="t">14:55</i> 식당에서 나와 환승센터 3층으로 (인사는 여기서)</span></label></li>
+    <li><label><input type="checkbox" data-k="a3"><span><i class="t">15:10</i> 3층 2번 홈 도착</span></label></li>
+    <li><label><input type="checkbox" data-k="a4"><span><i class="t">15:20</i> 버스 탑승</span></label></li>
+    <li><label><input type="checkbox" data-k="a5"><span><i class="t">19:40</i> 인천공항 T1 도착 (권장 도착 19:50이라 빠듯해요)</span></label></li>
+    <li><label><input type="checkbox" data-k="a6"><span><i class="t">22:50</i> ✈️ YP151 출발</span></label></li>
+  </ul>
+  <div class="sub">🌴 호놀룰루 (현지 시각)</div>
+  <ul class="chk">
+    <li><label><input type="checkbox" data-k="a7"><span><i class="t">12:10</i> 호놀룰루 T2 도착 (한국 12/15 07:10)</span></label></li>
+    <li><label><input type="checkbox" data-k="a8"><span>📶 미국 eSIM 켜기</span></label></li>
+    <li><label><input type="checkbox" data-k="a9"><span><i class="t">13:00</i> 셔틀로 Alamo 지점, 렌터카 인수</span></label></li>
+    <li><label><input type="checkbox" data-k="a10"><span><i class="t">15:00</i> 에어비앤비 체크인</span></label></li>
+    <li><label><input type="checkbox" data-k="a11"><span>여유 되면 18:00 전에 Coral Lounge에서 미리 등록</span></label></li>
+  </ul>
+  <div class="tl">
+    <div><i class="t">18:00</i> 🥂 Welcome Reception, Great Lawn (~20:00)</div>
+    <div><i class="t">20:00</i> 스터디카이 시간 (한국 12/15 15:00)</div>
+  </div>
+  <details><summary>🌅 여유 되면 오후 드라이브 (예전 계획표)</summary>
+    <div class="muted">차를 받은 뒤 일몰(17:50쯤) 전 동부 해안 코스. 체크인을 조금 늦추고 18:00 리셉션 전에 돌아오는 일정이에요. 차에 짐을 두고 내리지 마세요.</div>
+    <ul class="chk">
+      <li><label><input type="checkbox" data-k="dr1"><span>탄탈루스 전망대 (Pu'u Ualaka'a): 호놀룰루·다이아몬드헤드 파노라마</span></label></li>
+      <li><label><input type="checkbox" data-k="dr2"><span>다이아몬드 헤드 전망대: 파도와 서퍼 10~15분</span></label></li>
+      <li><label><input type="checkbox" data-k="dr3"><span>라나이 전망대 & 할로나 블로우홀</span></label></li>
+      <li><label><input type="checkbox" data-k="dr4"><span>마카푸우 포인트 전망대: 등대와 토끼섬, 여기서 돌아오기</span></label></li>
+    </ul>
+    <div class="muted">대안: 노스쇼어 (돌 플랜테이션 → 거북이 해변 → 할레이바), 왕복 4.5~5시간이라 이 날엔 빠듯해요.</div>
+  </details>
+  <details><summary>🚗 렌터카 정보</summary>
+    <div class="note n-sun">Alamo, 12/14 13:00 인수 → 12/15 13:00 반납. 공항 터미널에서 셔틀, 영업 05:00~23:00. 콤팩트 세단 자동, 주행 무제한, 가득 받아 가득 반납. 챙길 것: 여권, 면허 2종, 주 운전자 카드, 바우처. 무료 취소는 12/14 12:00 전까지.</div>
+  </details>
+</div>
+</section>
+
+<section id="d15" class="sec">
+<h2><span class="daybadge" style="background:linear-gradient(135deg,#0e8fa3,#36c3c9)">12월<b>15</b></span>화 · 학회 첫날</h2>
+<div class="card">
+  <ul class="chk">
+    <li><label><input type="checkbox" data-k="c1"><span>등록 데스크 (Coral Lounge 07:30~17:00)에서 명찰·패킷</span></label></li>
+    <li><label><input type="checkbox" data-k="c2"><span>⛽ 기름 가득 채우기</span></label></li>
+    <li><label><input type="checkbox" data-k="c3"><span>아침에 렌터카 반납 (13:00까지, 아침이면 주차비 없음)</span></label></li>
+    <li><label><input type="checkbox" data-k="c4"><span>공항에서 W 라인 버스나 Uber·Lyft(약 $35)로 학회장</span></label></li>
+  </ul>
+  <div class="filt" data-filter><button class="on" data-f="all">전체</button><button data-f="1">★ 이상</button><button data-f="2">★★만</button></div>
+  <div class="sub">10:30~11:15 RI 포스터</div>
+  <ul class="chk">
+    <li class="talk s2"><label><input type="checkbox" data-k="c5"><span><span class="star">★★</span> <span class="tag">TuAT4.6</span><span class="tag">S.Pacific 2 · 10:45</span><br>Robust Data-Driven Controller Design with Finite Frequency Samples</span></label></li>
+    <li class="talk"><label><input type="checkbox" data-k="c6"><span><span class="tag">TuAT1.8</span><span class="tag">S.Pacific 1 · 10:51</span><br>Data-Driven Unknown Input Reconstruction for MIMO Systems</span></label></li>
+    <li class="talk"><label><input type="checkbox" data-k="c7"><span><span class="tag">TuAT2.12</span><span class="tag">Coral 1 · 11:03</span><br>Barrier Functions against Safety Drift in Shared Control</span></label></li>
+  </ul>
+  <div class="sub">오후</div>
+  <ul class="chk">
+    <li class="talk"><label><input type="checkbox" data-k="c8"><span><i class="t">14:00</i> <span class="tag">TuBT1.3 · S.Pacific 1</span><br>Torque Estimation in PMSMs: Robust Observer Design</span></label></li>
+    <li class="talk"><label><input type="checkbox" data-k="c9"><span><i class="t">14:15</i> <span class="tag">TuBT3.4 · Coral 2</span><br>Data-Driven Design of Distributed Unknown Input Observers</span></label></li>
+    <li class="talk s2"><label><input type="checkbox" data-k="c10"><span><i class="t">16:15</i> <span class="star">★★</span> <span class="tag">TuCT17.3 · Sea Pearl 1</span><br>Locally Consistent Projection-Based SRIV for Continuous-Time Systems</span></label></li>
+    <li class="talk s1"><label><input type="checkbox" data-k="c11"><span><i class="t">16:30</i> <span class="star">★</span> <span class="tag">TuCT14.4 · Honolulu 2</span><br>Near-Optimal Control for Current Ripple Reduction via LMIs</span></label></li>
+  </ul>
+  <div class="sub">⚡ 16:45 겹침, 하나 고르기</div>
+  <div class="pick">
+    <label><input type="radio" name="x15" value="a" data-k="x15"><span><span class="star">★</span> TuCT14.5 · Honolulu 2 (같은 방, 추천)<br><span class="muted">Fundamental Disturbance Rejection Performance Limits for LTI Systems</span></span></label>
+    <label><input type="radio" name="x15" value="b" data-k="x15"><span>TuCT2.5 · Coral 1<br><span class="muted">Learning Surrogate LPV State-Space Models with UQ</span></span></label>
+  </div>
+  <div class="tl" style="margin-top:12px"><div><i class="t">18:00</i> 🍹 Newcomers Aperitif, Great Lawn</div></div>
+  <details><summary>🍽️ 학회 기간 맛집·장보기 (예전 계획표, 영업시간은 가기 전 확인)</summary>
+    <ul class="chk">
+      <li><label><input type="checkbox" data-k="fd1"><span>🐟 오노 시푸드: 아히 포케 볼 (일·월 휴무로 적혀 있었어요)</span></label></li>
+      <li><label><input type="checkbox" data-k="fd2"><span>🛒 푸드랜드 팜스 알라모아나: 포케 + 스테이크 장보기</span></label></li>
+      <li><label><input type="checkbox" data-k="fd3"><span>🍳 사이드 스트리트 인: 폭찹, 갈릭치킨 (양 많음)</span></label></li>
+      <li><label><input type="checkbox" data-k="fd4"><span>☕ 아일랜드 빈티지 커피: 아침 아사이 볼</span></label></li>
+      <li><label><input type="checkbox" data-k="fd5"><span>🥐 코나 커피 퍼베이어스: 코나 드립 + 퀸아망</span></label></li>
+      <li><label><input type="checkbox" data-k="fd6"><span>🍜 마루카메 우동: 가성비 한 끼</span></label></li>
+      <li><label><input type="checkbox" data-k="fd7"><span>🥩 홀푸드 퀸: 리브아이 장보기</span></label></li>
+      <li><label><input type="checkbox" data-k="fd8"><span>🌙 돈키호테: 늦은 밤 장보기·기념품</span></label></li>
+    </ul>
+  </details>
+</div>
+</section>
+
+<section id="d16" class="sec">
+<h2><span class="daybadge" style="background:linear-gradient(135deg,#2f9e6e,#36c3c9)">12월<b>16</b></span>수 · 학회</h2>
+<div class="card">
+  <div class="muted">숙소 ↔ 학회장은 걷거나 버스</div>
+  <ul class="chk">
+    <li class="talk"><label><input type="checkbox" data-k="e1"><span><i class="t">10:30</i> <span class="tag">WeAT2.8 · Coral 1 · 10:51</span><br>Safety-Critical Online Adaptive Impedance Control</span></label></li>
+    <li class="talk s1"><label><input type="checkbox" data-k="e2"><span><i class="t">13:45</i> <span class="star">★</span> <span class="tag">WeBT1.2 · S.Pacific 1</span><br>Robust Stability Criterion for Discrete-Time DOBs with Exact ZOH</span></label></li>
+  </ul>
+  <div class="sub">⚡ 14:00 겹침, 하나 고르기</div>
+  <div class="pick">
+    <label><input type="radio" name="x16" value="a" data-k="x16"><span><span class="star">★★</span> WeBT13.3 · Honolulu 1 (추천)<br><span class="muted">Frequency-Domain Data-Driven Tuning of HIGS Controllers</span></span></label>
+    <label><input type="radio" name="x16" value="b" data-k="x16"><span>WeBT7.3 · S.Pacific 3<br><span class="muted">Curvature-Aware Expected Free Energy as BO Acquisition</span></span></label>
+  </div>
+  <div class="sub">Honolulu 1에 그대로</div>
+  <ul class="chk">
+    <li class="talk"><label><input type="checkbox" data-k="e3"><span><i class="t">14:15</i> <span class="tag">WeBT13.4</span><br>Fault-Tolerant Control of Deformable Mirrors</span></label></li>
+    <li class="talk s2"><label><input type="checkbox" data-k="e4"><span><i class="t">14:45</i> <span class="star">★★</span> <span class="tag">WeBT13.6</span><br>FRF-Based Nominal Model for Asymmetric Hybrid Gantry. 저자 확인, 차별점 정리</span></label></li>
+    <li class="talk"><label><input type="checkbox" data-k="e5"><span><i class="t">16:15</i> <span class="tag">WeCT19.3 · Iolani 1-2</span><br>Adaptive SMC with Friction Compensation, Pneumatic Cylinder</span></label></li>
+  </ul>
+  <div class="tl"><div><i class="t">18:00</i> 🏖️ NextCom Social Event, 알라모아나 비치 파크 (~21:00)</div></div>
+</div>
+</section>
+
+<section id="d17" class="sec">
+<h2><span class="daybadge" style="background:linear-gradient(135deg,#ff5d8f,#ff8a4c)">12월<b>17</b></span>목 · 🎤 내 발표 날</h2>
+<div class="card" style="border:2px solid var(--pink)">
+  <div class="note n-pink" style="margin-top:0"><b>ThAT1 RI 세션 · South Pacific 1 · 10:30~11:15</b><br>내 논문 CABO는 <b>다섯 번째 (ThAT1.5)</b>, 플래시 토크 <b>10:42~10:45</b>. 이어서 11:15까지 인터랙티브.<br>좌장 Corrado Possieri · 부좌장 Eric Rogers</div>
+  <ul class="chk">
+    <li><label><input type="checkbox" data-k="f1"><span><i class="t">09:00</i> 숙소 출발 (걷기, 버스, Uber·Lyft)</span></label></li>
+    <li><label><input type="checkbox" data-k="f2"><span><i class="t">09:30</i> 커피 브레이크 때 방에 들어가 화면 연결 확인, 좌장 인사</span></label></li>
+    <li><label><input type="checkbox" data-k="f3"><span>💻 노트북 · 충전기 · HDMI 어댑터</span></label></li>
+    <li><label><input type="checkbox" data-k="f4"><span><i class="t">10:42</i> 🎤 3분 플래시 토크 (2:50 목표)</span></label></li>
+    <li><label><input type="checkbox" data-k="f5"><span><i class="t">~11:15</i> 42인치 화면에 노트북 연결해 인터랙티브</span></label></li>
+  </ul>
+  <details><summary>📝 2:50 대본 흐름</summary>
+    <div class="tl">
+      <div><i class="t">0:00</i> 이름, 제목, 훅: "적으면 못 따라가고, 많으면 발산합니다"</div>
+      <div><i class="t">0:15</i> 문제: 차수의 정확도-조건수 트레이드오프 (조건수 막대 그림)</div>
+      <div><i class="t">0:50</i> 아이디어: BO가 차수, ILC가 파라미터 (블록도)</div>
+      <div><i class="t">1:40</i> 결과: two-mass 시뮬, 고잡음에서도 안정 (오차 수렴 그림)</div>
+      <div><i class="t">2:30</i> 마무리: "화면 앞에서 보여드릴게요. ThAT1.5"</div>
+    </div>
+  </details>
+  <details><summary>❓ 나올 만한 질문 (준비하면 체크)</summary>
+    <ul class="chk">
+      <li><label><input type="checkbox" data-k="q1"><span>후보가 적으면 전수 탐색하면 되지 않나?</span></label></li>
+      <li><label><input type="checkbox" data-k="q2"><span>비용함수 가중치는? 바꾸면 차수가 달라지나?</span></label></li>
+      <li><label><input type="checkbox" data-k="q3"><span>조건수 문제는 ridge 정규화로 풀면 되지 않나?</span></label></li>
+      <li><label><input type="checkbox" data-k="q4"><span>AIC·BIC, 교차검증과 뭐가 다른가?</span></label></li>
+      <li><label><input type="checkbox" data-k="q5"><span>이산 변수에 GP를 어떻게? (커널, 반올림)</span></label></li>
+      <li><label><input type="checkbox" data-k="q6"><span>잡음·기준 궤적이 바뀌면 다시 골라야 하나?</span></label></li>
+      <li><label><input type="checkbox" data-k="q7"><span>기저함수 종류가 달라도 되나?</span></label></li>
+      <li><label><input type="checkbox" data-k="q8"><span>실제 장비 실험은 언제?</span></label></li>
+    </ul>
+  </details>
+</div>
+<div class="card">
+  <div class="sub" style="margin-top:0">같은 세션 ILC 포스터</div>
+  <ul class="chk">
+    <li class="talk"><label><input type="checkbox" data-k="g1"><span><span class="tag">ThAT1.2 · 10:33</span><br>Data-Driven Norm-Optimal ILC</span></label></li>
+    <li class="talk"><label><input type="checkbox" data-k="g2"><span><span class="tag">ThAT1.3 · 10:36</span><br>Dual-Stage ILC with Markov Parameters</span></label></li>
+    <li class="talk"><label><input type="checkbox" data-k="g3"><span><span class="tag">ThAT6.13 · Tapa 3 · 11:06</span><br>Time-Optimal Braking for VSAs (자리 비울 수 있을 때만)</span></label></li>
+  </ul>
+  <div class="sub">오후</div>
+  <ul class="chk">
+    <li class="talk s1"><label><input type="checkbox" data-k="g4"><span><i class="t">16:00</i> <span class="star">★</span> <span class="tag">ThCT17.2 · Sea Pearl 1</span><br>Motion-Sickness-Aware Vehicle Control via IFT</span></label></li>
+    <li class="talk"><label><input type="checkbox" data-k="g5"><span><i class="t">16:30</i> <span class="tag">ThCT13.4 · Honolulu 1</span><br>Guidance of a Human Driver by an Automated Vehicle</span></label></li>
+    <li class="talk"><label><input type="checkbox" data-k="g6"><span><i class="t">17:00</i> <span class="tag">ThCT20.6 · Iolani 3-4</span><br>General Disturbance Estimation of Robots</span></label></li>
+  </ul>
+  <div class="sub">⚡ 17:15 겹침, 하나 고르기</div>
+  <div class="pick">
+    <label><input type="radio" name="x17" value="a" data-k="x17"><span><span class="star">★</span> ThCT17.7 · Sea Pearl 1<br><span class="muted">Soil-Tool Force Estimation with Truncated IV</span></span></label>
+    <label><input type="radio" name="x17" value="b" data-k="x17"><span><span class="star">★</span> ThCT10.7 · Nautilus 1<br><span class="muted">Wave-Based Bilateral Teleoperation</span></span></label>
+  </div>
+  <div class="sub">🌙 저녁: 하나 고르기</div>
+  <div class="tl"><div><i class="t">18:00</i> 🏆 Award Ceremony, Tapa 2 (~19:30)</div></div>
+  <div class="pick">
+    <label><input type="radio" name="x17n" value="a" data-k="x17n"><span>🍽️ 20:00 Conference Banquet, Coral Ballroom</span></label>
+    <label><input type="radio" name="x17n" value="b" data-k="x17n"><span>💻 20:00 랩세미나 (한국 12/18 15:00)</span></label>
+  </div>
+</div>
+</section>
+
+<section id="d18" class="sec">
+<h2><span class="daybadge" style="background:linear-gradient(135deg,#ffc15e,#ff8a4c)">12월<b>18</b></span>금 · 마지막 날</h2>
+<div class="card">
+  <ul class="chk"><li><label><input type="checkbox" data-k="h0"><span>✈️ AS831 온라인 체크인, 좌석 지정</span></label></li>
+  <li><label><input type="checkbox" data-k="h0b"><span>🎁 <a href="#gift" style="color:inherit">기념품 리스트</a> 남은 것 사기</span></label></li>
+  <li><label><input type="checkbox" data-k="h0c"><span>⚖️ 위탁 캐리어 무게 중간 점검 (23kg)</span></label></li></ul>
+  <div class="sub">10:30~11:15 RI 포스터</div>
+  <ul class="chk">
+    <li class="talk s2"><label><input type="checkbox" data-k="h1"><span><span class="star">★★</span> <span class="tag">FrAT1.13 · S.Pacific 1 · 11:06</span><br>FRF-Based Structured Controller Tuning via Dynamic Error Budgeting</span></label></li>
+    <li class="talk"><label><input type="checkbox" data-k="h2"><span><span class="tag">FrAT1.8 · S.Pacific 1 · 10:51</span><br>Data-Driven H∞ Control in the EIV Setting</span></label></li>
+    <li class="talk"><label><input type="checkbox" data-k="h3"><span><span class="tag">FrAT4.4 · S.Pacific 2 · 10:39</span><br>Optimal Centered Active Excitation in System ID</span></label></li>
+    <li class="talk"><label><input type="checkbox" data-k="h4"><span><span class="tag">FrAT4.14 · S.Pacific 2 · 11:09</span><br>Passive System ID from Frequency-Domain Data</span></label></li>
+    <li class="talk"><label><input type="checkbox" data-k="h5"><span><span class="tag">FrAT8.3 · Tapa 2 · 10:36</span><br>Robust Performance of LPV Systems via Data-Driven IQCs</span></label></li>
+    <li class="talk"><label><input type="checkbox" data-k="h6"><span><span class="tag">FrAT3.10 · Coral 2 · 10:57</span><br>Safe Event-Triggered GP Learning</span></label></li>
+  </ul>
+  <div class="sub">오후</div>
+  <ul class="chk">
+    <li class="talk s1"><label><input type="checkbox" data-k="h7"><span><i class="t">13:30</i> <span class="star">★</span> <span class="tag">FrBT1.1 · S.Pacific 1</span><br>Kernel-Based Regularized FRF Estimation</span></label></li>
+    <li class="talk"><label><input type="checkbox" data-k="h8"><span><i class="t">16:00</i> <span class="tag">FrCT20.2 · Iolani 3-4</span><br>Sensor-To-Sensor Transmissibility Operators</span></label></li>
+    <li class="talk"><label><input type="checkbox" data-k="h9"><span><i class="t">16:15</i> <span class="tag">FrCT11.3 · Iolani 7</span><br>Gap between H2 Optimal Control and Disturbance Decoupling</span></label></li>
+    <li class="talk"><label><input type="checkbox" data-k="h10"><span><i class="t">17:00</i> <span class="tag">FrCT1.6 · S.Pacific 1</span><br>Real-Time Reference Shaping for Servo Systems</span></label></li>
+  </ul>
+  <div class="tl"><div><i class="t">18:00</i> 👋 Farewell Reception, Great Lawn</div></div>
+</div>
+</section>
+
+<section id="d19" class="sec">
+<h2><span class="daybadge" style="background:linear-gradient(135deg,#0e8fa3,#7b61ff)">12월<b>19</b></span>토 · 안녕 하와이</h2>
+<div class="card">
+  <ul class="chk">
+    <li><label><input type="checkbox" data-k="i1"><span><i class="t">11:00</i> 에어비앤비 체크아웃 (한국 12/20 06:00)</span></label></li>
+    <li><label><input type="checkbox" data-k="i2"><span>🚕 Uber·Lyft나 택시로 공항 (약 $35, 합승 셔틀 약 $25)</span></label></li>
+    <li><label><input type="checkbox" data-k="i3"><span>📶 미국 eSIM은 12:10쯤 끝나요, 이후 공항 Wi-Fi</span></label></li>
+    <li><label><input type="checkbox" data-k="i4"><span>🧳 위탁 2개 각 23kg, 기내 55x35x22 + 개인 물품 10kg</span></label></li>
+    <li><label><input type="checkbox" data-k="i4b"><span>🍯 꿀·소스 등 100ml 넘는 액체는 위탁 캐리어에, 지퍼백 이중 포장</span></label></li>
+    <li><label><input type="checkbox" data-k="i5"><span>미국 eSIM 회선 끄기</span></label></li>
+    <li><label><input type="checkbox" data-k="i6"><span><i class="t">15:10</i> ✈️ AS831 호놀룰루 T2 출발</span></label></li>
+  </ul>
+</div>
+</section>
+
+<section id="d20" class="sec">
+<h2><span class="daybadge" style="background:linear-gradient(135deg,#e5484d,#ff8a4c)">12월<b>20</b></span>일~월 · 도쿄 환승 → 집</h2>
+<div class="card">
+  <div class="note n-sun" style="margin-top:0">⚠️ 일요일 밤이라 일찍 닫는 가게가 많아요. 짐은 T3에서 찾아 맡기고 다음 날 아침 다시 부쳐야 해요.</div>
+  <ul class="chk">
+    <li><label><input type="checkbox" data-k="j1"><span><i class="t">19:30</i> 하네다 T3 도착, 🇯🇵 일본 eSIM 켜기</span></label></li>
+    <li><label><input type="checkbox" data-k="j2"><span>입국심사, 짐 찾기</span></label></li>
+    <li><label><input type="checkbox" data-k="j3"><span>2층 짐 보관 카운터에 캐리어 (24시간, 하루 1,000엔)</span></label></li>
+    <li><label><input type="checkbox" data-k="j4"><span><i class="t">20:30</i> 게이큐로 시나가와 (약 18분)</span></label></li>
+    <li><label><input type="checkbox" data-k="j5"><span><i class="t">21:00</i> 🍻 시나가와 고난 출구에서 친구와 저녁</span></label></li>
+    <li><label><input type="checkbox" data-k="j6"><span>🛏️ 넷카페로 (여권 챙기기)</span></label></li>
+    <li><label><input type="checkbox" data-k="j7"><span>첫차 (게이큐 05:09 특급, 05:28 쾌특), 06:00 전 T3</span></label></li>
+    <li><label><input type="checkbox" data-k="j8"><span>캐리어 찾고 3층에서 JL091 체크인</span></label></li>
+    <li><label><input type="checkbox" data-k="j9"><span><i class="t">08:10</i> ✈️ JL091 → 10:45 김포</span></label></li>
+  </ul>
+  <div class="sub">🍜 저녁 후보 고르기 (가기 전 영업시간 재확인)</div>
+  <div class="pick">
+    <label><input type="radio" name="din" value="a" data-k="din"><span>酔っ手羽 (이자카야)<br><span class="muted">일요일 다음 날 05:00까지, 평균 2,500엔, 역 4분</span></span></label>
+    <label><input type="radio" name="din" value="b" data-k="din"><span>わらやき屋 (짚불 가다랑어 다타키)<br><span class="muted">22:30까지, 평균 4,000엔, 21:00 전 입장 권장</span></span></label>
+    <label><input type="radio" name="din" value="c" data-k="din"><span>오이스터 바 (아트레 4층)<br><span class="muted">마지막 주문 21:00, 빠듯해요</span></span></label>
+  </div>
+  <div class="sub">🛏️ 넷카페 고르기</div>
+  <div class="pick">
+    <label><input type="radio" name="net" value="a" data-k="net"><span>快活CLUB 고탄다 동쪽 출구<br><span class="muted">시나가와에서 야마노테선 2정거장</span></span></label>
+    <label><input type="radio" name="net" value="b" data-k="net"><span>自遊空間 SELF 고탄다 동쪽 출구</span></label>
+    <label><input type="radio" name="net" value="c" data-k="net"><span>自遊空間 NEXT 가마타 서쪽 출구<br><span class="muted">공항과 더 가깝고 05:19 첫차 (2024년 정보)</span></span></label>
+    <label><input type="radio" name="net" value="d" data-k="net"><span>T3에서 밤 보내기<br><span class="muted">24시간 공항, 샤워 30분 1,500엔, 짐도 T3에</span></span></label>
+  </div>
+  <div class="sub">🏠 12/21 김포 → 집</div>
+  <div class="tl">
+    <div><i class="t">10:45</i> 김포 도착, 11:30쯤 나옴. 일본 eSIM 끄기</div>
+    <div><i class="t">~12:00</i> 공항철도 → 서울역 (약 20분)</div>
+    <div><i class="t">12:16</i> KTX (14:10 동대구) 또는 12:39 (14:22). 39,000원, 코레일 앱</div>
+    <div><i class="t">15:30</i> 🏠 동대구에서 택시로 집 도착</div>
+  </div>
+</div>
+</section>
+
+<section id="gift" class="sec">
+<h2>🎁 기념품 쇼핑</h2>
+<div class="card" style="background:linear-gradient(135deg,var(--card),var(--chip))">
+  <div class="row" style="justify-content:space-between;align-items:flex-end">
+    <div><div class="muted">산 것 합계 (세전)</div><div class="big"><span id="gsum">$0</span><span class="muted" style="font-size:15px;font-weight:600"> / $465</span></div></div>
+    <div style="text-align:right"><div class="muted">개수</div><div style="font-size:20px;font-weight:800" id="gcnt">0 / 16</div></div>
+  </div>
+  <div class="prog"><i id="gbar"></i></div>
+  <div class="muted" style="margin-top:8px">세금(약 4.7%) 넣으면 예상 $487 · 예상 무게 11~14kg. 예전 계획표 기준 금액이에요.</div>
+  <div class="note n-sun">🚫 햄·소시지가 든 런처블, 육포처럼 <b>고기가 든 식품은 일본·한국 모두 반입 금지</b>예요. 도쿄에서 짐을 찾아 입국하니 일본 규정도 적용돼요. 지금 리스트엔 고기 든 품목은 없어요.</div>
+</div>
+<div class="card"><div class="sub" style="margin-top:0">💝 여자친구</div><ul class="chk">
+<li><label><input type="checkbox" data-k="g1" data-usd="32"><span>빅아일랜드 캔디즈 기프트 박스 <span class="tag">$32</span><br><span class="muted">알라모아나 1층 · 부서짐 주의</span></span></label></li>
+<li><label><input type="checkbox" data-k="g2" data-usd="38"><span>100% 코나 커피 원두/드립백 <span class="tag">$38</span><br><span class="muted">코나 커피 매장 · 위탁</span></span></label></li>
+<li><label><input type="checkbox" data-k="g3" data-usd="22"><span>하와이 한정 산리오 굿즈 (키링·파우치) <span class="tag">$22</span><br><span class="muted">ABC 스토어</span></span></label></li>
+<li><label><input type="checkbox" data-k="g4" data-usd="18"><span>릴리코이 립밤·핸드크림 세트 <span class="tag">$18</span><br><span class="muted">ABC 스토어·홀푸드 · 위탁</span></span></label></li>
+</ul></div>
+<div class="card"><div class="sub" style="margin-top:0">🎀 여자친구 부모님</div><ul class="chk">
+<li><label><input type="checkbox" data-k="g5" data-usd="42"><span>100% 코나 커피 프리미엄 기프트 세트 <span class="tag">$42</span><br><span class="muted">포장에 '100% Kona' 확인 · 위탁</span></span></label></li>
+<li><label><input type="checkbox" data-k="g6" data-usd="36"><span>빅아일랜드 캔디즈 시그니처 박스 (중/대) <span class="tag">$36</span><br><span class="muted">알라모아나 1층 · 캐리어 가운데</span></span></label></li>
+<li><label><input type="checkbox" data-k="g7" data-usd="24"><span>하와이산 화이트 허니 <span class="tag">$24</span><br><span class="muted">푸드랜드·홀푸드 · 지퍼백, 위탁</span></span></label></li>
+</ul></div>
+<div class="card"><div class="sub" style="margin-top:0">🍍 여자친구 여동생</div><ul class="chk">
+<li><label><input type="checkbox" data-k="g8" data-usd="20"><span>호놀룰루 쿠키 컴퍼니 파인애플 틴케이스 <span class="tag">$20</span><br><span class="muted">와이키키·알라모아나 · 위탁</span></span></label></li>
+<li><label><input type="checkbox" data-k="g9" data-usd="16"><span>홀푸드 HONOLULU 에코백 <span class="tag">$16</span><br><span class="muted">홀푸드 퀸 · 캐리어 바닥</span></span></label></li>
+</ul></div>
+<div class="card"><div class="sub" style="margin-top:0">🥜 여자친구 남동생</div><ul class="chk">
+<li><label><input type="checkbox" data-k="g10" data-usd="26"><span>마우나 로아 마카다미아 6캔 + 초콜릿 <span class="tag">$26</span><br><span class="muted">월마트·타겟·푸드랜드</span></span></label></li>
+<li><label><input type="checkbox" data-k="g11" data-usd="13"><span>후리카케 팝콘 & 마우이 어니언 칩 ×2 <span class="tag">$13</span><br><span class="muted">푸드랜드·돈키호테 · 완충재로</span></span></label></li>
+</ul></div>
+<div class="card"><div class="sub" style="margin-top:0">👨‍👩‍👦 우리 부모님</div><ul class="chk">
+<li><label><input type="checkbox" data-k="g12" data-usd="70"><span>100% 코나 커피 대용량 2팩 ×2 <span class="tag">$70</span><br><span class="muted">푸드랜드 · 위탁</span></span></label></li>
+<li><label><input type="checkbox" data-k="g13" data-usd="32"><span>화이트 허니 + 릴리코이 버터 <span class="tag">$32</span><br><span class="muted">푸드랜드·홀푸드 · 지퍼백 이중 포장</span></span></label></li>
+<li><label><input type="checkbox" data-k="g14" data-usd="32"><span>마우나 로아 마카다미아 대용량 파우치 ×2 <span class="tag">$32</span><br><span class="muted">월마트·타겟 (ABC보다 쌈)</span></span></label></li>
+</ul></div>
+<div class="card"><div class="sub" style="margin-top:0">🧪 형제 · 랩실</div><ul class="chk">
+<li><label><input type="checkbox" data-k="g15" data-usd="30"><span>하와이안 호스트 초콜릿 멀티팩 ×2 <span class="tag">$30</span><br><span class="muted">월마트·돈키호테 번들</span></span></label></li>
+<li><label><input type="checkbox" data-k="g16" data-usd="14"><span>구아바·릴리코이 캔 / 코나 맥주 4~6캔 <span class="tag">$14</span><br><span class="muted">푸드랜드·타겟 · 비닐 밀봉</span></span></label></li>
+</ul></div>
+<div class="card"><div class="sub" style="margin-top:0">🧳 패킹 메모</div>
+  <ul class="chk">
+    <li><label><input type="checkbox" data-k="gp1"><span>쿠키 박스는 옷 사이에 끼워 가운데로</span></label></li>
+    <li><label><input type="checkbox" data-k="gp2"><span>꿀·스프레드는 지퍼백 두 겹, 위탁 캐리어에</span></label></li>
+    <li><label><input type="checkbox" data-k="gp3"><span>과자 봉지는 빈 공간 완충재로</span></label></li>
+  </ul></div>
+</section>
+
+<section id="esim" class="sec">
+<h2>📶 eSIM 켜기</h2>
+<div class="card">
+  <div class="note n-sea" style="margin-top:0">🇺🇸 <b>미국</b> 5일, 하루 100GB, 데이터 전용. 12/14 12:10쯤 켜면 12/19 12:10쯤 끝나요.</div>
+  <ul class="chk">
+    <li><label><input type="checkbox" data-k="s1"><span>미국 eSIM 회선 켜기 + 데이터 로밍 켜기</span></label></li>
+    <li><label><input type="checkbox" data-k="s2"><span>셀룰러 데이터를 미국 eSIM으로</span></label></li>
+    <li><label><input type="checkbox" data-k="s3"><span>iPhone '셀룰러 데이터 전환 허용' 끄기</span></label></li>
+    <li><label><input type="checkbox" data-k="s4"><span>한국 회선 데이터 로밍 끄기 (문자 받기용 회선은 켜 둬도 돼요)</span></label></li>
+  </ul>
+  <div class="note n-pink">🇯🇵 <b>일본</b> 1일, 30GB, DOCOMO 망. 켠 때부터 24시간이라 환승 전체를 덮어요. Android는 APN 직접 설정 (노션 eSIM 칸 참고).</div>
+  <div class="muted">안 되면: 비행기 모드 껐다 켜기 → APN 확인 → 네트워크 직접 선택. 두 eSIM 모두 전화번호가 없어서 통화는 보이스톡으로.</div>
+</div>
+</section>
+
+<section id="todo" class="sec">
+<h2>❓ 아직 확인할 것</h2>
+<div class="card">
+  <ul class="chk">
+    <li><label><input type="checkbox" data-k="t1"><span>숙소에서 학회장까지 걸어서 몇 분인지</span></label></li>
+    <li><label><input type="checkbox" data-k="t2"><span>하네다 넷카페, 친구 막차 시간</span></label></li>
+    <li><label><input type="checkbox" data-k="t3"><span>캘린더 시간 3곳이 항공권과 달라요 (하와이 도착, 하와이 출발, 도쿄→김포)</span></label></li>
+    <li><label><input type="checkbox" data-k="t4"><span>Best Student Paper 결과 (시상식 12/17 18:00 Tapa 2)</span></label></li>
+    <li><label><input type="checkbox" data-k="t5"><span>12/17 저녁 뱅킷 vs 랩세미나</span></label></li>
+  </ul>
+  <div class="note n-leaf">☕ 커피 브레이크 매일 09:30~10:00 (Coral Lounge), 15:15~15:45 (Coral & Palace Lounge). 📅 12/23 (수) TMech 마감.</div>
+</div>
+<p class="muted" style="text-align:center;margin-top:24px">🌺 노션 'CDC2026 하와이 출장' 페이지 기준 · 체크 상태는 이 기기에 저장돼요<br><button class="tbtn" id="reset" style="margin-top:10px;background:var(--chip);color:var(--sub);font-size:13px">체크 모두 지우기</button></p>
+</section>
+</main>
+
+<script>
+(function(){
+var KEY="cdc2026-hawaii-v1",st={};
+try{st=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+var boxes=[].slice.call(document.querySelectorAll('input[type=checkbox][data-k]'));
+var radios=[].slice.call(document.querySelectorAll('input[type=radio][data-k]'));
+boxes.forEach(function(b){var k=b.dataset.k;if(k in st)b.checked=!!st[k];});
+radios.forEach(function(r){if(st[r.dataset.k]===r.value)r.checked=true;});
+var emo=["🌺","✨","🌴","🎉","🐢","🌊"];
+function pop(x,y){for(var i=0;i<5;i++){var s=document.createElement("span");s.className="pop";s.textContent=emo[(Math.random()*emo.length)|0];s.style.left=(x-10)+"px";s.style.top=(y-10)+"px";s.style.setProperty("--dx",(Math.random()*120-60)+"px");s.style.animationDelay=(i*40)+"ms";document.body.appendChild(s);setTimeout(function(n){n.remove()}.bind(null,s),1100);}}
+function prog(){var n=boxes.filter(function(b){return b.checked}).length,p=Math.round(n/boxes.length*100);
+ document.getElementById("ring").style.strokeDashoffset=226.2*(1-p/100);document.getElementById("pct").textContent=p+"%";
+ var pk=[].slice.call(document.querySelectorAll('#pack input'));document.getElementById("packbar").style.width=(pk.filter(function(b){return b.checked}).length/pk.length*100)+"%";}
+boxes.forEach(function(b){b.addEventListener("change",function(e){st[b.dataset.k]=b.checked;save();prog();if(b.checked){var r=b.getBoundingClientRect();pop(r.left+12,r.top+12);if(navigator.vibrate)navigator.vibrate(12);}});});
+radios.forEach(function(r){r.addEventListener("change",function(){st[r.dataset.k]=r.value;save();var b=r.getBoundingClientRect();pop(b.left+10,b.top+10);});});
+function gift(){var g=[].slice.call(document.querySelectorAll('input[data-usd]')),sum=0,n=0;g.forEach(function(b){if(b.checked){sum+=+b.dataset.usd;n++;}});
+ document.getElementById("gsum").textContent="$"+(Math.round(sum*100)/100);document.getElementById("gcnt").textContent=n+" / "+g.length;document.getElementById("gbar").style.width=(sum/465*100)+"%";}
+boxes.forEach(function(b){if(b.dataset.usd)b.addEventListener("change",gift);});gift();
+prog();
+document.getElementById("reset").onclick=function(){if(confirm("체크와 선택을 모두 지울까요?")){st={};save();location.reload();}};
+document.querySelectorAll("[data-filter] button").forEach(function(bt){bt.onclick=function(){document.querySelectorAll("[data-filter] button").forEach(function(x){x.classList.toggle("on",x.dataset.f===bt.dataset.f)});document.body.classList.remove("only1","only2");if(bt.dataset.f!=="all")document.body.classList.add("only"+bt.dataset.f);};});
+// time converter
+var hi=document.getElementById("hi"),ko=document.getElementById("ko");
+function conv(){var v=(hi.value||"00:00").split(":"),h=+v[0]+19,m=v[1];var day=h>=24?"다음 날 ":"같은 날 ";h%=24;ko.textContent=day+String(h).padStart(2,"0")+":"+m;}
+hi.addEventListener("input",conv);conv();
+// countdown
+var target=Date.parse("2026-12-17T10:42:00-10:00"),cd=document.getElementById("cd");
+function hst(){return new Date(Date.now()-10*3600e3)}
+function tick(){var d=target-Date.now();if(d<=0){cd.textContent=d>-3*3600e3?"발표 중이거나 끝! 🎉":"발표 끝 🎉 수고했어요";}else{var D=Math.floor(d/864e5),H=Math.floor(d%864e5/36e5),M=Math.floor(d%36e5/6e4),S=Math.floor(d%6e4/1e3);cd.textContent=(D?D+"일 ":"")+H+"시간 "+M+"분 "+String(S).padStart(2,"0")+"초";}
+ var n=hst(),days=["일","월","화","수","목","금","토"];document.getElementById("nowtxt").textContent=(n.getUTCMonth()+1)+"/"+n.getUTCDate()+" ("+days[n.getUTCDay()]+") "+String(n.getUTCHours()).padStart(2,"0")+":"+String(n.getUTCMinutes()).padStart(2,"0")+" · 한국 "+new Date(Date.now()+9*3600e3).toISOString().slice(11,16);}
+tick();setInterval(tick,1000);
+// talk timer
+var segs=[[0,"0:00–0:15 이름, 제목, 한 줄 훅"],[15,"0:15–0:50 문제: 차수 트레이드오프"],[50,"0:50–1:40 아이디어: BO + ILC"],[100,"1:40–2:30 결과: two-mass 시뮬"],[150,"2:30–2:50 마무리: ThAT1.5"],[170,"⏱️ 2:50 넘었어요! 마무리"],[180,"🚨 3:00 초과"]];
+var t0=0,run=false,acc=0,iv,cnt=+(st.tcount||0),tt=document.getElementById("tt"),tb=document.getElementById("tbar"),ts=document.getElementById("tseg"),go=document.getElementById("tgo");
+document.getElementById("tcount").textContent=cnt;
+function el(){return acc+(run?(Date.now()-t0)/1000:0)}
+function draw(){var s=el(),i;tt.textContent=Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0");tb.style.width=Math.min(100,s/180*100)+"%";for(i=segs.length-1;i>=0;i--)if(s>=segs[i][0]){ts.textContent=segs[i][1];break;}tt.style.color=s>=170?"var(--pink)":"";}
+go.onclick=function(){if(run){acc=el();run=false;clearInterval(iv);go.textContent="계속";if(acc>=150){cnt++;st.tcount=cnt;save();document.getElementById("tcount").textContent=cnt;var r=go.getBoundingClientRect();pop(r.left+30,r.top);}}else{t0=Date.now();run=true;iv=setInterval(draw,200);go.textContent="정지";}};
+document.getElementById("trs").onclick=function(){run=false;clearInterval(iv);acc=0;go.textContent="시작";draw();};
+// active nav chip
+var links=[].slice.call(document.querySelectorAll("#nav a")),secs=links.map(function(a){return document.querySelector(a.getAttribute("href"))});
+var cur=-1;
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var i=secs.indexOf(e.target);links.forEach(function(a,j){a.classList.toggle("on",i===j)});if(i!==cur){cur=i;var nav=document.getElementById("nav"),a=links[i];nav.scrollTo({left:a.offsetLeft-(nav.clientWidth-a.offsetWidth)/2,behavior:"smooth"});}}})},{rootMargin:"-45% 0px -50% 0px"});secs.forEach(function(s){s&&io.observe(s)});}
+// jump to today's section
+var n=hst(),md=(n.getUTCMonth()+1)*100+n.getUTCDate(),map={1214:"d14",1215:"d15",1216:"d16",1217:"d17",1218:"d18",1219:"d19",1220:"d20",1221:"d20"};
+if(map[md]&&!location.hash){setTimeout(function(){document.getElementById(map[md]).scrollIntoView({behavior:"smooth"})},700);}
+})();
+</script>
+<script>if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(function(){});}</script>
+</body>
+</html>

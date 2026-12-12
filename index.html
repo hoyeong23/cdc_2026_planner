@@ -144,6 +144,19 @@ summary{cursor:pointer;font-weight:700;color:var(--sea);list-style:none}
 summary::-webkit-details-marker{display:none}
 summary::before{content:"▸ ";display:inline-block;transition:transform .2s}
 details[open] summary::before{transform:rotate(90deg)}
+.au{margin:-4px 0 0 38px;padding-bottom:10px}
+.chk li:has(.au) label{border-bottom:0}
+.chk li:has(.au){border-bottom:1px dashed var(--line)}
+.chk li:last-child:has(.au){border-bottom:0}
+.pick .au{margin:-2px 0 4px 12px}
+.au summary{font-size:.8rem;font-weight:600;color:var(--sub)}
+.aul{list-style:none;margin:6px 0 0;padding:8px 10px;border-radius:12px;background:rgba(14,143,163,.08);border-left:3px solid var(--sea);display:grid;gap:6px;animation:auIn .3s ease both}
+.aul li{display:flex;flex-direction:column;font-size:.85rem;line-height:1.3}
+.aul li span{font-size:.75rem;opacity:.7}
+.aul li.me b::after{content:" 🏠";}
+.aul li.me{color:var(--pink)}
+@keyframes auIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
 .filt{display:flex;gap:6px;margin:8px 0 0}
 .filt button{border:0;border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;font-weight:700;background:var(--chip);color:var(--ink);cursor:pointer}
 .filt button.on{background:var(--ink);color:var(--bg)}
@@ -253,21 +266,21 @@ body.only2 .talk:not(.s2),body.only1 .talk:not(.s1):not(.s2){display:none}
   <div class="filt" data-filter><button class="on" data-f="all">전체</button><button data-f="1">★ 이상</button><button data-f="2">★★만</button></div>
   <div class="sub">10:30~11:15 RI 포스터</div>
   <ul class="chk">
-    <li class="talk s2"><label><input type="checkbox" data-k="c5"><span><span class="star">★★</span> <span class="tag">TuAT4.6</span><span class="tag">S.Pacific 2 · 10:45</span><br>Robust Data-Driven Controller Design with Finite Frequency Samples</span></label></li>
-    <li class="talk"><label><input type="checkbox" data-k="c6"><span><span class="tag">TuAT1.8</span><span class="tag">S.Pacific 1 · 10:51</span><br>Data-Driven Unknown Input Reconstruction for MIMO Systems</span></label></li>
-    <li class="talk"><label><input type="checkbox" data-k="c7"><span><span class="tag">TuAT2.12</span><span class="tag">Coral 1 · 11:03</span><br>Barrier Functions against Safety Drift in Shared Control</span></label></li>
+    <li class="talk s2"><label><input type="checkbox" data-k="c5"><span><span class="star">★★</span> <span class="tag">TuAT4.6</span><span class="tag">S.Pacific 2 · 10:45</span><br>Robust Data-Driven Controller Design with Finite Frequency Samples</span></label><details class="au"><summary>저자 2명 · 소속 보기</summary><ul class="aul"><li><b>Philippe Schuchert</b><span>Huawei Research Center, Switzerland</span></li><li><b>Alireza Karimi</b><span>EPFL</span></li></ul></details></li>
+    <li class="talk"><label><input type="checkbox" data-k="c6"><span><span class="tag">TuAT1.8</span><span class="tag">S.Pacific 1 · 10:51</span><br>Data-Driven Unknown Input Reconstruction for MIMO Systems</span></label><details class="au"><summary>저자 4명 · 소속 보기</summary><ul class="aul"><li><b>Christian Enno Breukelman</b><span>KTH</span></li><li><b>Takumi Shinohara</b><span>KTH</span></li><li><b>Joowon Lee</b><span>KTH</span></li><li><b>Henrik Sandberg</b><span>KTH</span></li></ul></details></li>
+    <li class="talk"><label><input type="checkbox" data-k="c7"><span><span class="tag">TuAT2.12</span><span class="tag">Coral 1 · 11:03</span><br>Barrier Functions against Safety Drift in Shared Control</span></label><details class="au"><summary>저자 2명 · 소속 보기</summary><ul class="aul"><li><b>Muhammed Yusuf Uzun</b><span>Illinois Institute of Technology</span></li><li><b>Yildiray Yildiz</b><span>Bilkent University</span></li></ul></details></li>
   </ul>
   <div class="sub">오후</div>
   <ul class="chk">
-    <li class="talk"><label><input type="checkbox" data-k="c8"><span><i class="t">14:00</i> <span class="tag">TuBT1.3 · S.Pacific 1</span><br>Torque Estimation in PMSMs: Robust Observer Design</span></label></li>
-    <li class="talk"><label><input type="checkbox" data-k="c9"><span><i class="t">14:15</i> <span class="tag">TuBT3.4 · Coral 2</span><br>Data-Driven Design of Distributed Unknown Input Observers</span></label></li>
-    <li class="talk s2"><label><input type="checkbox" data-k="c10"><span><i class="t">16:15</i> <span class="star">★★</span> <span class="tag">TuCT17.3 · Sea Pearl 1</span><br>Locally Consistent Projection-Based SRIV for Continuous-Time Systems</span></label></li>
-    <li class="talk s1"><label><input type="checkbox" data-k="c11"><span><i class="t">16:30</i> <span class="star">★</span> <span class="tag">TuCT14.4 · Honolulu 2</span><br>Near-Optimal Control for Current Ripple Reduction via LMIs</span></label></li>
+    <li class="talk"><label><input type="checkbox" data-k="c8"><span><i class="t">14:00</i> <span class="tag">TuBT1.3 · S.Pacific 1</span><br>Torque Estimation in PMSMs: Robust Observer Design</span></label><details class="au"><summary>저자 4명 · 소속 보기</summary><ul class="aul"><li><b>Mira Khalil</b><span>Centrale Nantes</span></li><li><b>Arezki Fekik</b><span>Centrale Nantes</span></li><li><b>Malek Ghanes</b><span>Centrale Nantes</span></li><li><b>Abdelmalek Maloum</b><span>Ampere, Renault, TCR</span></li></ul></details></li>
+    <li class="talk"><label><input type="checkbox" data-k="c9"><span><i class="t">14:15</i> <span class="tag">TuBT3.4 · Coral 2</span><br>Data-Driven Design of Distributed Unknown Input Observers</span></label><details class="au"><summary>저자 2명 · 소속 보기</summary><ul class="aul"><li><b>Giorgia Disarò</b><span>Università di Padova</span></li><li><b>Maria Elena Valcher</b><span>Università di Padova</span></li></ul></details></li>
+    <li class="talk s2"><label><input type="checkbox" data-k="c10"><span><i class="t">16:15</i> <span class="star">★★</span> <span class="tag">TuCT17.3 · Sea Pearl 1</span><br>Locally Consistent Projection-Based SRIV for Continuous-Time Systems</span></label><details class="au"><summary>저자 3명 · 소속 보기</summary><ul class="aul"><li><b>Thomas Zeiringer</b><span>Graz University of Technology</span></li><li><b>Hugues Garnier</b><span>University of Lorraine</span></li><li><b>Martin Horn</b><span>Graz University of Technology</span></li></ul></details></li>
+    <li class="talk s1"><label><input type="checkbox" data-k="c11"><span><i class="t">16:30</i> <span class="star">★</span> <span class="tag">TuCT14.4 · Honolulu 2</span><br>Near-Optimal Control for Current Ripple Reduction via LMIs</span></label><details class="au"><summary>저자 4명 · 소속 보기</summary><ul class="aul"><li><b>Huu-Thinh Do</b><span>University of Michigan</span></li><li><b>Trung Tran</b><span>University of Michigan</span></li><li><b>Jing Sun</b><span>University of Michigan</span></li><li><b>Ilya V. Kolmanovsky</b><span>University of Michigan</span></li></ul></details></li>
   </ul>
   <div class="sub">⚡ 16:45 겹침, 하나 고르기</div>
   <div class="pick">
-    <label><input type="radio" name="x15" value="a" data-k="x15"><span><span class="star">★</span> TuCT14.5 · Honolulu 2 (같은 방, 추천)<br><span class="muted">Fundamental Disturbance Rejection Performance Limits for LTI Systems</span></span></label>
-    <label><input type="radio" name="x15" value="b" data-k="x15"><span>TuCT2.5 · Coral 1<br><span class="muted">Learning Surrogate LPV State-Space Models with UQ</span></span></label>
+    <label><input type="radio" name="x15" value="a" data-k="x15"><span><span class="star">★</span> TuCT14.5 · Honolulu 2 (같은 방, 추천)<br><span class="muted">Fundamental Disturbance Rejection Performance Limits for LTI Systems</span></span></label><details class="au"><summary>저자 2명 · 소속 보기</summary><ul class="aul"><li><b>Joyce Lai</b><span>University of Michigan, Ann Arbor</span></li><li><b>Peter Seiler</b><span>University of Michigan, Ann Arbor</span></li></ul></details>
+    <label><input type="radio" name="x15" value="b" data-k="x15"><span>TuCT2.5 · Coral 1<br><span class="muted">Learning Surrogate LPV State-Space Models with UQ</span></span></label><details class="au"><summary>저자 3명 · 소속 보기</summary><ul class="aul"><li><b>Edgar Javier Olucha Delgado</b><span>Eindhoven University of Technology</span></li><li><b>Amritam Das</b><span>Eindhoven University of Technology</span></li><li><b>Roland Tóth</b><span>Eindhoven University of Technology</span></li></ul></details>
   </div>
   <div class="tl" style="margin-top:12px"><div><i class="t">18:00</i> 🍹 Newcomers Aperitif, Great Lawn</div></div>
   <details><summary>🍽️ 학회 기간 맛집·장보기 (예전 계획표, 영업시간은 가기 전 확인)</summary>
@@ -290,19 +303,19 @@ body.only2 .talk:not(.s2),body.only1 .talk:not(.s1):not(.s2){display:none}
 <div class="card">
   <div class="muted">숙소 ↔ 학회장은 걷거나 버스</div>
   <ul class="chk">
-    <li class="talk"><label><input type="checkbox" data-k="e1"><span><i class="t">10:30</i> <span class="tag">WeAT2.8 · Coral 1 · 10:51</span><br>Safety-Critical Online Adaptive Impedance Control</span></label></li>
-    <li class="talk s1"><label><input type="checkbox" data-k="e2"><span><i class="t">13:45</i> <span class="star">★</span> <span class="tag">WeBT1.2 · S.Pacific 1</span><br>Robust Stability Criterion for Discrete-Time DOBs with Exact ZOH</span></label></li>
+    <li class="talk"><label><input type="checkbox" data-k="e1"><span><i class="t">10:30</i> <span class="tag">WeAT2.8 · Coral 1 · 10:51</span><br>Safety-Critical Online Adaptive Impedance Control</span></label><details class="au"><summary>저자 5명 · 소속 보기</summary><ul class="aul"><li><b>Faisal Haruna Lawan</b><span>The University of Manchester</span></li><li><b>Xiaoran Han</b><span>University of Manchester</span></li><li><b>Joaquin Carrasco</b><span>University of Manchester</span></li><li><b>Barry Lennox</b><span>University of Manchester</span></li><li><b>Xiaoxiao Cheng</b><span>The University of Manchester</span></li></ul></details></li>
+    <li class="talk s1"><label><input type="checkbox" data-k="e2"><span><i class="t">13:45</i> <span class="star">★</span> <span class="tag">WeBT1.2 · S.Pacific 1</span><br>Robust Stability Criterion for Discrete-Time DOBs with Exact ZOH</span></label><details class="au"><summary>저자 2명 · 소속 보기</summary><ul class="aul"><li><b>Hamin Chang</b><span>Seoul National University</span></li><li><b>Hyuntae Kim</b><span>University of Maryland</span></li></ul></details></li>
   </ul>
   <div class="sub">⚡ 14:00 겹침, 하나 고르기</div>
   <div class="pick">
-    <label><input type="radio" name="x16" value="a" data-k="x16"><span><span class="star">★★</span> WeBT13.3 · Honolulu 1 (추천)<br><span class="muted">Frequency-Domain Data-Driven Tuning of HIGS Controllers</span></span></label>
-    <label><input type="radio" name="x16" value="b" data-k="x16"><span>WeBT7.3 · S.Pacific 3<br><span class="muted">Curvature-Aware Expected Free Energy as BO Acquisition</span></span></label>
+    <label><input type="radio" name="x16" value="a" data-k="x16"><span><span class="star">★★</span> WeBT13.3 · Honolulu 1 (추천)<br><span class="muted">Frequency-Domain Data-Driven Tuning of HIGS Controllers</span></span></label><details class="au"><summary>저자 5명 · 소속 보기</summary><ul class="aul"><li><b>Haoyu Zhu</b><span>Tsinghua University</span></li><li><b>Yulin Xia</b><span>Tsinghua University</span></li><li><b>Kaiming Yang</b><span>Tsinghua University</span></li><li><b>Haixing Miao</b><span>Tsinghua University</span></li><li><b>Yu Zhu</b><span>Tsinghua University</span></li></ul></details>
+    <label><input type="radio" name="x16" value="b" data-k="x16"><span>WeBT7.3 · S.Pacific 3<br><span class="muted">Curvature-Aware Expected Free Energy as BO Acquisition</span></span></label><details class="au"><summary>저자 2명 · 소속 보기</summary><ul class="aul"><li><b>Ajith Anil Meera</b><span>TU Eindhoven</span></li><li><b>Wouter Marco Kouw</b><span>TU Eindhoven</span></li></ul></details>
   </div>
   <div class="sub">Honolulu 1에 그대로</div>
   <ul class="chk">
-    <li class="talk"><label><input type="checkbox" data-k="e3"><span><i class="t">14:15</i> <span class="tag">WeBT13.4</span><br>Fault-Tolerant Control of Deformable Mirrors</span></label></li>
-    <li class="talk s2"><label><input type="checkbox" data-k="e4"><span><i class="t">14:45</i> <span class="star">★★</span> <span class="tag">WeBT13.6</span><br>FRF-Based Nominal Model for Asymmetric Hybrid Gantry. 저자 확인, 차별점 정리</span></label></li>
-    <li class="talk"><label><input type="checkbox" data-k="e5"><span><i class="t">16:15</i> <span class="tag">WeCT19.3 · Iolani 1-2</span><br>Adaptive SMC with Friction Compensation, Pneumatic Cylinder</span></label></li>
+    <li class="talk"><label><input type="checkbox" data-k="e3"><span><i class="t">14:15</i> <span class="tag">WeBT13.4</span><br>Fault-Tolerant Control of Deformable Mirrors</span></label><details class="au"><summary>저자 4명 · 소속 보기</summary><ul class="aul"><li><b>Binyan Xu</b><span>University of Guelph</span></li><li><b>Matthias Goy</b><span>Fraunhofer IOF</span></li><li><b>Khaled Aljanaideh</b><span>Qatar University</span></li><li><b>Mohammad Al Janaideh</b><span>University of Guelph</span></li></ul></details></li>
+    <li class="talk s2"><label><input type="checkbox" data-k="e4"><span><i class="t">14:45</i> <span class="star">★★</span> <span class="tag">WeBT13.6</span><br>FRF-Based Nominal Model for Asymmetric Hybrid Gantry. 저자 확인, 차별점 정리</span></label><details class="au"><summary>저자 4명 · 소속 보기</summary><ul class="aul"><li><b>Hanul Jung</b><span>ETRI</span></li><li class="me"><b>Jegwon Yoon</b><span>DGIST</span></li><li class="me"><b>Taejune Kong</b><span>DGIST</span></li><li class="me"><b>Sehoon Oh</b><span>DGIST</span></li></ul></details></li>
+    <li class="talk"><label><input type="checkbox" data-k="e5"><span><i class="t">16:15</i> <span class="tag">WeCT19.3 · Iolani 1-2</span><br>Adaptive SMC with Friction Compensation, Pneumatic Cylinder</span></label><details class="au"><summary>저자 3명 · 소속 보기</summary><ul class="aul"><li><b>Ammar Yacoub</b><span>Southern Methodist University</span></li><li><b>Yildirim Hurmuzlu</b><span>Southern Methodist University</span></li><li><b>Edmond Richer</b><span>SMU</span></li></ul></details></li>
   </ul>
   <div class="tl"><div><i class="t">18:00</i> 🏖️ NextCom Social Event, 알라모아나 비치 파크 (~21:00)</div></div>
 </div>
@@ -344,20 +357,20 @@ body.only2 .talk:not(.s2),body.only1 .talk:not(.s1):not(.s2){display:none}
 <div class="card">
   <div class="sub" style="margin-top:0">같은 세션 ILC 포스터</div>
   <ul class="chk">
-    <li class="talk"><label><input type="checkbox" data-k="g1"><span><span class="tag">ThAT1.2 · 10:33</span><br>Data-Driven Norm-Optimal ILC</span></label></li>
-    <li class="talk"><label><input type="checkbox" data-k="g2"><span><span class="tag">ThAT1.3 · 10:36</span><br>Dual-Stage ILC with Markov Parameters</span></label></li>
-    <li class="talk"><label><input type="checkbox" data-k="g3"><span><span class="tag">ThAT6.13 · Tapa 3 · 11:06</span><br>Time-Optimal Braking for VSAs (자리 비울 수 있을 때만)</span></label></li>
+    <li class="talk"><label><input type="checkbox" data-k="g1"><span><span class="tag">ThAT1.2 · 10:33</span><br>Data-Driven Norm-Optimal ILC</span></label><details class="au"><summary>저자 2명 · 소속 보기</summary><ul class="aul"><li><b>Valerio Auriemma</b><span>Università di Roma Tor Vergata</span></li><li><b>Corrado Possieri</b><span>Università di Roma Tor Vergata</span></li></ul></details></li>
+    <li class="talk"><label><input type="checkbox" data-k="g2"><span><span class="tag">ThAT1.3 · 10:36</span><br>Dual-Stage ILC with Markov Parameters</span></label><details class="au"><summary>저자 2명 · 소속 보기</summary><ul class="aul"><li><b>Mai Umeda</b><span>Tokyo Metropolitan University</span></li><li><b>Shiro Masuda</b><span>Tokyo Metropolitan University</span></li></ul></details></li>
+    <li class="talk"><label><input type="checkbox" data-k="g3"><span><span class="tag">ThAT6.13 · Tapa 3 · 11:06</span><br>Time-Optimal Braking for VSAs (자리 비울 수 있을 때만)</span></label><details class="au"><summary>저자 1명 · 소속 보기</summary><ul class="aul"><li><b>Mehmet Can Özparpucu</b><span>Cigus GmbH</span></li></ul></details></li>
   </ul>
   <div class="sub">오후</div>
   <ul class="chk">
-    <li class="talk s1"><label><input type="checkbox" data-k="g4"><span><i class="t">16:00</i> <span class="star">★</span> <span class="tag">ThCT17.2 · Sea Pearl 1</span><br>Motion-Sickness-Aware Vehicle Control via IFT</span></label></li>
-    <li class="talk"><label><input type="checkbox" data-k="g5"><span><i class="t">16:30</i> <span class="tag">ThCT13.4 · Honolulu 1</span><br>Guidance of a Human Driver by an Automated Vehicle</span></label></li>
-    <li class="talk"><label><input type="checkbox" data-k="g6"><span><i class="t">17:00</i> <span class="tag">ThCT20.6 · Iolani 3-4</span><br>General Disturbance Estimation of Robots</span></label></li>
+    <li class="talk s1"><label><input type="checkbox" data-k="g4"><span><i class="t">16:00</i> <span class="star">★</span> <span class="tag">ThCT17.2 · Sea Pearl 1</span><br>Motion-Sickness-Aware Vehicle Control via IFT</span></label><details class="au"><summary>저자 2명 · 소속 보기</summary><ul class="aul"><li><b>Uta Kawakami</b><span>The University of Osaka</span></li><li><b>Kenji Sawada</b><span>The University of Osaka</span></li></ul></details></li>
+    <li class="talk"><label><input type="checkbox" data-k="g5"><span><i class="t">16:30</i> <span class="tag">ThCT13.4 · Honolulu 1</span><br>Guidance of a Human Driver by an Automated Vehicle</span></label><details class="au"><summary>저자 4명 · 소속 보기</summary><ul class="aul"><li><b>Bence Szaksz</b><span>University of Michigan</span></li><li><b>Nathan van de Wouw</b><span>Eindhoven University of Technology</span></li><li><b>Gabor Stepan</b><span>Budapest University of Technology and Economics</span></li><li><b>Gabor Orosz</b><span>University of Michigan</span></li></ul></details></li>
+    <li class="talk"><label><input type="checkbox" data-k="g6"><span><i class="t">17:00</i> <span class="tag">ThCT20.6 · Iolani 3-4</span><br>General Disturbance Estimation of Robots</span></label><details class="au"><summary>저자 3명 · 소속 보기</summary><ul class="aul"><li><b>Bolin Li</b><span>Huazhong University of Science and Technology</span></li><li><b>Gewei Zuo</b><span>Huazhong University of Science and Technology</span></li><li><b>Lijun Zhu</b><span>Huazhong University of Science and Technology</span></li></ul></details></li>
   </ul>
   <div class="sub">⚡ 17:15 겹침, 하나 고르기</div>
   <div class="pick">
-    <label><input type="radio" name="x17" value="a" data-k="x17"><span><span class="star">★</span> ThCT17.7 · Sea Pearl 1<br><span class="muted">Soil-Tool Force Estimation with Truncated IV</span></span></label>
-    <label><input type="radio" name="x17" value="b" data-k="x17"><span><span class="star">★</span> ThCT10.7 · Nautilus 1<br><span class="muted">Wave-Based Bilateral Teleoperation</span></span></label>
+    <label><input type="radio" name="x17" value="a" data-k="x17"><span><span class="star">★</span> ThCT17.7 · Sea Pearl 1<br><span class="muted">Soil-Tool Force Estimation with Truncated IV</span></span></label><details class="au"><summary>저자 2명 · 소속 보기</summary><ul class="aul"><li><b>Viktor Uvesten</b><span>Linköping University, Väderstad AB</span></li><li><b>Martin Enqvist</b><span>Linköping University</span></li></ul></details>
+    <label><input type="radio" name="x17" value="b" data-k="x17"><span><span class="star">★</span> ThCT10.7 · Nautilus 1<br><span class="muted">Wave-Based Bilateral Teleoperation</span></span></label><details class="au"><summary>저자 3명 · 소속 보기</summary><ul class="aul"><li><b>G. Q. Bao Tran</b><span>University of Illinois Urbana-Champaign</span></li><li><b>Takanori Miyoshi</b><span>Nagaoka Univ. of Tech.</span></li><li><b>Duc Tho Ho</b><span>Ho Chi Minh City University of Technology</span></li></ul></details>
   </div>
   <div class="sub">🌙 저녁: 하나 고르기</div>
   <div class="tl"><div><i class="t">18:00</i> 🏆 Award Ceremony, Tapa 2 (~19:30)</div></div>
@@ -376,19 +389,19 @@ body.only2 .talk:not(.s2),body.only1 .talk:not(.s1):not(.s2){display:none}
   <li><label><input type="checkbox" data-k="h0c"><span>⚖️ 위탁 캐리어 무게 중간 점검 (23kg)</span></label></li></ul>
   <div class="sub">10:30~11:15 RI 포스터</div>
   <ul class="chk">
-    <li class="talk s2"><label><input type="checkbox" data-k="h1"><span><span class="star">★★</span> <span class="tag">FrAT1.13 · S.Pacific 1 · 11:06</span><br>FRF-Based Structured Controller Tuning via Dynamic Error Budgeting</span></label></li>
-    <li class="talk"><label><input type="checkbox" data-k="h2"><span><span class="tag">FrAT1.8 · S.Pacific 1 · 10:51</span><br>Data-Driven H∞ Control in the EIV Setting</span></label></li>
-    <li class="talk"><label><input type="checkbox" data-k="h3"><span><span class="tag">FrAT4.4 · S.Pacific 2 · 10:39</span><br>Optimal Centered Active Excitation in System ID</span></label></li>
-    <li class="talk"><label><input type="checkbox" data-k="h4"><span><span class="tag">FrAT4.14 · S.Pacific 2 · 11:09</span><br>Passive System ID from Frequency-Domain Data</span></label></li>
-    <li class="talk"><label><input type="checkbox" data-k="h5"><span><span class="tag">FrAT8.3 · Tapa 2 · 10:36</span><br>Robust Performance of LPV Systems via Data-Driven IQCs</span></label></li>
-    <li class="talk"><label><input type="checkbox" data-k="h6"><span><span class="tag">FrAT3.10 · Coral 2 · 10:57</span><br>Safe Event-Triggered GP Learning</span></label></li>
+    <li class="talk s2"><label><input type="checkbox" data-k="h1"><span><span class="star">★★</span> <span class="tag">FrAT1.13 · S.Pacific 1 · 11:06</span><br>FRF-Based Structured Controller Tuning via Dynamic Error Budgeting</span></label><details class="au"><summary>저자 5명 · 소속 보기</summary><ul class="aul"><li><b>Shaowei Zhan</b><span>Tsinghua University</span></li><li><b>Sen Lu</b><span>Tsinghua University</span></li><li><b>Kaiming Yang</b><span>Tsinghua University</span></li><li><b>Jingjie Wu</b><span>University of Wisconsin-Madison</span></li><li><b>Yu Zhu</b><span>Tsinghua University</span></li></ul></details></li>
+    <li class="talk"><label><input type="checkbox" data-k="h2"><span><span class="tag">FrAT1.8 · S.Pacific 1 · 10:51</span><br>Data-Driven H∞ Control in the EIV Setting</span></label><details class="au"><summary>저자 3명 · 소속 보기</summary><ul class="aul"><li><b>Fang Jia</b><span>Shanghai Jiao Tong University</span></li><li><b>Xianwei Li</b><span>Shanghai Jiao Tong University</span></li><li><b>Shaoyuan Li</b><span>Shanghai Jiao Tong University</span></li></ul></details></li>
+    <li class="talk"><label><input type="checkbox" data-k="h3"><span><span class="tag">FrAT4.4 · S.Pacific 2 · 10:39</span><br>Optimal Centered Active Excitation in System ID</span></label><details class="au"><summary>저자 2명 · 소속 보기</summary><ul class="aul"><li><b>Kaito Ito</b><span>The University of Tokyo</span></li><li><b>Alexandre Proutiere</b><span>KTH</span></li></ul></details></li>
+    <li class="talk"><label><input type="checkbox" data-k="h4"><span><span class="tag">FrAT4.14 · S.Pacific 2 · 11:09</span><br>Passive System ID from Frequency-Domain Data</span></label><details class="au"><summary>저자 3명 · 소속 보기</summary><ul class="aul"><li><b>Simone Pirrera</b><span>Politecnico di Torino</span></li><li><b>Nicolás Faedo</b><span>Politecnico di Torino</span></li><li><b>Diego Regruto</b><span>Politecnico di Torino</span></li></ul></details></li>
+    <li class="talk"><label><input type="checkbox" data-k="h5"><span><span class="tag">FrAT8.3 · Tapa 2 · 10:36</span><br>Robust Performance of LPV Systems via Data-Driven IQCs</span></label><details class="au"><summary>저자 3명 · 소속 보기</summary><ul class="aul"><li><b>Emily Burgin</b><span>TU Dresden</span></li><li><b>Peter Seiler</b><span>University of Michigan, Ann Arbor</span></li><li><b>Harald Pfifer</b><span>TU Dresden</span></li></ul></details></li>
+    <li class="talk"><label><input type="checkbox" data-k="h6"><span><span class="tag">FrAT3.10 · Coral 2 · 10:57</span><br>Safe Event-Triggered GP Learning</span></label><details class="au"><summary>저자 5명 · 소속 보기</summary><ul class="aul"><li><b>Armin Lederer</b><span>National University of Singapore</span></li><li><b>Azra Begzadić</b><span>UC San Diego</span></li><li><b>Sandra Hirche</b><span>TU München</span></li><li><b>Jorge Cortes</b><span>UC San Diego</span></li><li><b>Sylvia Herbert</b><span>UC San Diego</span></li></ul></details></li>
   </ul>
   <div class="sub">오후</div>
   <ul class="chk">
-    <li class="talk s1"><label><input type="checkbox" data-k="h7"><span><i class="t">13:30</i> <span class="star">★</span> <span class="tag">FrBT1.1 · S.Pacific 1</span><br>Kernel-Based Regularized FRF Estimation</span></label></li>
-    <li class="talk"><label><input type="checkbox" data-k="h8"><span><i class="t">16:00</i> <span class="tag">FrCT20.2 · Iolani 3-4</span><br>Sensor-To-Sensor Transmissibility Operators</span></label></li>
-    <li class="talk"><label><input type="checkbox" data-k="h9"><span><i class="t">16:15</i> <span class="tag">FrCT11.3 · Iolani 7</span><br>Gap between H2 Optimal Control and Disturbance Decoupling</span></label></li>
-    <li class="talk"><label><input type="checkbox" data-k="h10"><span><i class="t">17:00</i> <span class="tag">FrCT1.6 · S.Pacific 1</span><br>Real-Time Reference Shaping for Servo Systems</span></label></li>
+    <li class="talk s1"><label><input type="checkbox" data-k="h7"><span><i class="t">13:30</i> <span class="star">★</span> <span class="tag">FrBT1.1 · S.Pacific 1</span><br>Kernel-Based Regularized FRF Estimation</span></label><details class="au"><summary>저자 3명 · 소속 보기</summary><ul class="aul"><li><b>Meng Zhang</b><span>CUHK-Shenzhen</span></li><li><b>Xiaozhu Fang</b><span>CUHK-Shenzhen</span></li><li><b>Tianshi Chen</b><span>CUHK-Shenzhen</span></li></ul></details></li>
+    <li class="talk"><label><input type="checkbox" data-k="h8"><span><i class="t">16:00</i> <span class="tag">FrCT20.2 · Iolani 3-4</span><br>Sensor-To-Sensor Transmissibility Operators</span></label><details class="au"><summary>저자 2명 · 소속 보기</summary><ul class="aul"><li><b>Khaled Aljanaideh</b><span>Qatar University</span></li><li><b>Mohammad Al Janaideh</b><span>University of Guelph</span></li></ul></details></li>
+    <li class="talk"><label><input type="checkbox" data-k="h9"><span><i class="t">16:15</i> <span class="tag">FrCT11.3 · Iolani 7</span><br>Gap between H2 Optimal Control and Disturbance Decoupling</span></label><details class="au"><summary>저자 2명 · 소속 보기</summary><ul class="aul"><li><b>Ruirui Ma</b><span>Georgia Institute of Technology</span></li><li><b>Sarah H.Q. Li</b><span>Georgia Institute of Technology</span></li></ul></details></li>
+    <li class="talk"><label><input type="checkbox" data-k="h10"><span><i class="t">17:00</i> <span class="tag">FrCT1.6 · S.Pacific 1</span><br>Real-Time Reference Shaping for Servo Systems</span></label><details class="au"><summary>저자 4명 · 소속 보기</summary><ul class="aul"><li><b>Zehui Lu</b><span>Independent Researcher</span></li><li><b>Yebin Wang</b><span>Mitsubishi Electric Research Labs</span></li><li><b>Go Sato</b><span>Mitsubishi Electric Corporation</span></li><li><b>Tomoya Fujita</b><span>Mitsubishi Electric Corporation</span></li></ul></details></li>
   </ul>
   <div class="tl"><div><i class="t">18:00</i> 👋 Farewell Reception, Great Lawn</div></div>
 </div>
