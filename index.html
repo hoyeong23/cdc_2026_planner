@@ -57,15 +57,15 @@ body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system
 </style>
 <main class="wrap">
 <nav class="nav" id="nav">
-  <a href="#today">⭐ 지금</a><a href="#tools">🧰 도구</a><a href="#past">📦 지난 일정</a><a href="#d16">16 수</a><a href="#d17">17 목 🎤</a><a href="#d18">18 금</a><a href="#d19">19 토</a><a href="#d20">20–21 도쿄</a><a href="#gift">🎁 기념품</a><a href="#esim">📶 eSIM</a><a href="#todo">❓ 확인</a>
+  <a href="#today">⭐ 지금</a><a href="#tools">🧰 도구</a><a href="#past">📦 지난 일정</a><a href="#d18">18 금</a><a href="#d19">19 토</a><a href="#d20">20–21 도쿄</a><a href="#gift">🎁 기념품</a><a href="#esim">📶 eSIM</a><a href="#todo">❓ 확인</a>
 </nav>
 
 <section id="today" class="card" style="background:linear-gradient(135deg,var(--card),var(--chip))">
   <div class="row" style="justify-content:space-between">
     <div>
-      <div class="muted">내 플래시 토크까지</div>
-      <div class="big" id="cd">12/17 (목) 10:42</div>
-      <div class="muted" id="cdk">한국 시각 12/18 05:42 · South Pacific 1</div>
+      <div class="muted">✈️ 집으로 가는 AS831까지</div>
+      <div class="big" id="cd">12/19 (토) 15:10</div>
+      <div class="muted" id="cdk">한국 시각 12/20 10:10 · 호놀룰루 T2</div>
     </div>
     <svg width="86" height="86" viewBox="0 0 86 86" aria-label="체크리스트 진행률">
       <circle cx="43" cy="43" r="36" fill="none" stroke="var(--line)" stroke-width="9"/>
@@ -93,22 +93,6 @@ body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system
     <input id="hi" type="time" value="10:42">
     <div style="margin-top:10px;font-size:18px">🇰🇷 <b id="ko">다음 날 05:42</b></div>
     <div class="muted">한국 = 하와이 + 19시간 (도쿄는 한국과 같아요)</div>
-  </div>
-  <div class="card">
-    <div style="font-weight:800;margin-bottom:6px">🎤 플래시 토크 연습 타이머</div>
-    <div class="muted">목표 2:50 · 질문 없음 · 3분 엄수</div>
-    <div style="position:relative;height:14px;background:var(--line);border-radius:999px;margin:14px 0;overflow:hidden">
-      <div id="tbar" style="position:absolute;inset:0 auto 0 0;width:0;background:linear-gradient(90deg,#2f9e6e,#ffc15e 80%,#ff5d8f);border-radius:999px;transition:width .2s linear"></div>
-    </div>
-    <div class="row" style="justify-content:space-between">
-      <div class="big" id="tt">0:00</div>
-      <div class="row" style="gap:8px">
-        <button class="tbtn" id="tgo" style="background:var(--sea);color:#fff">시작</button>
-        <button class="tbtn" id="trs" style="background:var(--chip);color:var(--ink)">초기화</button>
-      </div>
-    </div>
-    <div id="tseg" class="muted" style="margin-top:8px">0:00–0:15 이름, 제목, 한 줄 훅</div>
-    <div class="muted" style="margin-top:6px">연습 횟수: <b id="tcount">0</b> / 3</div>
   </div>
 </section>
 
@@ -171,7 +155,7 @@ body.only2 .talk:not(.s2),body.only1 .talk:not(.s1):not(.s2){display:none}
 @keyframes popf{from{opacity:1;transform:translate(0,0) scale(.6)}to{opacity:0;transform:translate(var(--dx),-80px) scale(1.3)}}
 </style>
 
-<details id="past" class="past"><summary>📦 지난 일정 (출국 전 ~ 12/15 화) · 눌러서 펼치기</summary>
+<details id="past" class="past"><summary>📦 지난 일정 (출국 전 ~ 12/17 목) · 눌러서 펼치기</summary>
 <section id="before" class="sec">
 <h2>✅ 출국 전 체크</h2>
 <div class="card" data-group>
@@ -303,8 +287,6 @@ body.only2 .talk:not(.s2),body.only1 .talk:not(.s1):not(.s2){display:none}
 </div>
 </section>
 
-</details>
-
 <section id="d16" class="sec">
 <h2><span class="daybadge" style="background:linear-gradient(135deg,#2f9e6e,#36c3c9)">12월<b>16</b></span>수 · 학회</h2>
 <div class="card">
@@ -395,12 +377,15 @@ body.only2 .talk:not(.s2),body.only1 .talk:not(.s1):not(.s2){display:none}
 </div>
 </section>
 
+</details>
+
 <section id="d18" class="sec">
 <h2><span class="daybadge" style="background:linear-gradient(135deg,#ffc15e,#ff8a4c)">12월<b>18</b></span>금 · 바다·다이아몬드 헤드</h2>
 <div class="card">
   <div class="muted">학회 발표는 오늘 다 빼고 자유 일정이에요</div>
   <div class="sub">🏖️ 오전 · 와이키키 해변</div>
   <ul class="chk">
+    <li><label><input type="checkbox" data-k="h10b"><span><i class="t">07:30</i> 🧺 빨래 돌리기 · 08:25쯤 끝나면 널고 출발</span></label></li>
     <li><label><input type="checkbox" data-k="h11"><span><i class="t">08:30</i> 숙소 출발 → 와이키키 해변 (W 라인 Waikiki 방향이나 걸어서)</span></label></li>
     <li><label><input type="checkbox" data-k="h12"><span><i class="t">09:00</i> 🏊 와이키키 해변 수영 (~11:00) · 선크림, 수건, 방수팩</span></label></li>
     <li><label><input type="checkbox" data-k="h13"><span><i class="t">11:15</i> 🍜 와이키키에서 점심, 물 넉넉히 사기</span></label></li>
@@ -415,7 +400,7 @@ body.only2 .talk:not(.s2),body.only1 .talk:not(.s1):not(.s2){display:none}
   </ul>
   <div class="sub">🏠 숙소 들러서 준비</div>
   <ul class="chk">
-    <li><label><input type="checkbox" data-k="h19"><span><i class="t">16:15</i> 숙소 도착 · 샤워, 옷 갈아입기</span></label></li>
+    <li><label><input type="checkbox" data-k="h19"><span><i class="t">16:15</i> 숙소 도착 · 빨래 걷기, 샤워, 옷 갈아입기</span></label></li>
     <li><label><input type="checkbox" data-k="h0"><span><i class="t">16:30</i> ✈️ AS831 온라인 체크인, 좌석 지정 (15:10부터 열림)</span></label></li>
     <li><label><input type="checkbox" data-k="h0c"><span>⚖️ 위탁 캐리어 무게 중간 점검 (23kg)</span></label></li>
     <li><label><input type="checkbox" data-k="h0b"><span>🎁 <a href="#gift" style="color:inherit">기념품 리스트</a> 남은 것 사기</span></label></li>
@@ -585,26 +570,18 @@ var hi=document.getElementById("hi"),ko=document.getElementById("ko");
 function conv(){var v=(hi.value||"00:00").split(":"),h=+v[0]+19,m=v[1];var day=h>=24?"다음 날 ":"같은 날 ";h%=24;ko.textContent=day+String(h).padStart(2,"0")+":"+m;}
 hi.addEventListener("input",conv);conv();
 // countdown
-var target=Date.parse("2026-12-17T10:42:00-10:00"),cd=document.getElementById("cd");
+var target=Date.parse("2026-12-19T15:10:00-10:00"),cd=document.getElementById("cd");
 function hst(){return new Date(Date.now()-10*3600e3)}
-function tick(){var d=target-Date.now();if(d<=0){cd.textContent=d>-3*3600e3?"발표 중이거나 끝! 🎉":"발표 끝 🎉 수고했어요";}else{var D=Math.floor(d/864e5),H=Math.floor(d%864e5/36e5),M=Math.floor(d%36e5/6e4),S=Math.floor(d%6e4/1e3);cd.textContent=(D?D+"일 ":"")+H+"시간 "+M+"분 "+String(S).padStart(2,"0")+"초";}
+function tick(){var d=target-Date.now();if(d<=0){cd.textContent="출발 ✈️ 수고했어요";}else{var D=Math.floor(d/864e5),H=Math.floor(d%864e5/36e5),M=Math.floor(d%36e5/6e4),S=Math.floor(d%6e4/1e3);cd.textContent=(D?D+"일 ":"")+H+"시간 "+M+"분 "+String(S).padStart(2,"0")+"초";}
  var n=hst(),days=["일","월","화","수","목","금","토"];document.getElementById("nowtxt").textContent=(n.getUTCMonth()+1)+"/"+n.getUTCDate()+" ("+days[n.getUTCDay()]+") "+String(n.getUTCHours()).padStart(2,"0")+":"+String(n.getUTCMinutes()).padStart(2,"0")+" · 한국 "+new Date(Date.now()+9*3600e3).toISOString().slice(11,16);}
 tick();setInterval(tick,1000);
-// talk timer
-var segs=[[0,"0:00–0:15 이름, 제목, 한 줄 훅"],[15,"0:15–0:50 문제: 차수 트레이드오프"],[50,"0:50–1:40 아이디어: BO + ILC"],[100,"1:40–2:30 결과: two-mass 시뮬"],[150,"2:30–2:50 마무리: ThAT1.5"],[170,"⏱️ 2:50 넘었어요! 마무리"],[180,"🚨 3:00 초과"]];
-var t0=0,run=false,acc=0,iv,cnt=+(st.tcount||0),tt=document.getElementById("tt"),tb=document.getElementById("tbar"),ts=document.getElementById("tseg"),go=document.getElementById("tgo");
-document.getElementById("tcount").textContent=cnt;
-function el(){return acc+(run?(Date.now()-t0)/1000:0)}
-function draw(){var s=el(),i;tt.textContent=Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0");tb.style.width=Math.min(100,s/180*100)+"%";for(i=segs.length-1;i>=0;i--)if(s>=segs[i][0]){ts.textContent=segs[i][1];break;}tt.style.color=s>=170?"var(--pink)":"";}
-go.onclick=function(){if(run){acc=el();run=false;clearInterval(iv);go.textContent="계속";if(acc>=150){cnt++;st.tcount=cnt;save();document.getElementById("tcount").textContent=cnt;var r=go.getBoundingClientRect();pop(r.left+30,r.top);}}else{t0=Date.now();run=true;iv=setInterval(draw,200);go.textContent="정지";}};
-document.getElementById("trs").onclick=function(){run=false;clearInterval(iv);acc=0;go.textContent="시작";draw();};
 // active nav chip
 var links=[].slice.call(document.querySelectorAll("#nav a")),secs=links.map(function(a){return document.querySelector(a.getAttribute("href"))});
 var cur=-1;
 if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var i=secs.indexOf(e.target);links.forEach(function(a,j){a.classList.toggle("on",i===j)});if(i!==cur){cur=i;var nav=document.getElementById("nav"),a=links[i];nav.scrollTo({left:a.offsetLeft-(nav.clientWidth-a.offsetWidth)/2,behavior:"smooth"});}}})},{rootMargin:"-45% 0px -50% 0px"});secs.forEach(function(s){s&&io.observe(s)});}
 // jump to today's section
 var n=hst(),md=(n.getUTCMonth()+1)*100+n.getUTCDate(),map={1214:"d14",1215:"d15",1216:"d16",1217:"d17",1218:"d18",1219:"d19",1220:"d20",1221:"d20"};
-if(map[md]&&!location.hash){setTimeout(function(){var t=document.getElementById(map[md]);if(t.closest("details:not([open])"))t=document.getElementById("d16");t.scrollIntoView({behavior:"smooth"})},700);}
+if(map[md]&&!location.hash){setTimeout(function(){var t=document.getElementById(map[md]);if(t.closest("details:not([open])"))t=document.getElementById("d18");t.scrollIntoView({behavior:"smooth"})},700);}
 })();
 </script>
 <script>if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(function(){});}</script>
